@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:51:37.938Z",
+  "updatedAt": "2026-12-14T23:36:23.887Z",
   "note": "H2O PR preserves only values reported by PREPA. No mock values, guessed capacities, synthetic trends or invented percentages are added.",
   "generation": {
     "status": "live",
     "sourceUrl": "https://operationdata.prepa.pr.gov/dataSource.js",
-    "fetchedAt": "2026-12-14T05:51:37.604Z",
-    "lastSuccessAt": "2026-12-14T05:51:37.604Z",
-    "observedAtRaw": "12/14/2026 1:47:42 AM",
+    "fetchedAt": "2026-12-14T23:36:23.498Z",
+    "lastSuccessAt": "2026-12-14T23:36:23.498Z",
+    "observedAtRaw": "12/14/2026 7:31:11 PM",
     "metrics": [
       {
         "index": "0",
         "description": "Total de Generación",
-        "value": 2029
+        "value": 2498
       },
       {
         "index": "1",
         "description": "PREPA",
-        "value": 55
+        "value": 59
       },
       {
         "index": "2",
         "description": "PPOA",
-        "value": 45
+        "value": 41
       },
       {
         "index": "3",
@@ -37,27 +37,27 @@
       {
         "index": "5",
         "description": "Reserva en Rotación",
-        "value": 327
+        "value": 27
       },
       {
         "index": "6",
         "description": "Reserva Operacional",
-        "value": 481
+        "value": 32
       },
       {
         "index": "7",
         "description": "Capacidad Disponible",
-        "value": 2498
+        "value": 2523
       },
       {
         "index": "8",
         "description": "Próxima Hora MW",
-        "value": 1925
+        "value": 2503
       },
       {
         "index": "9",
         "description": "Máxima para Hoy",
-        "value": 2157
+        "value": 2514
       },
       {
         "index": "10",
@@ -73,19 +73,19 @@
     "byFuel": [
       {
         "fuel": "Bunker",
-        "value": 18
+        "value": 16
       },
       {
         "fuel": "Diesel",
-        "value": 18
+        "value": 25
       },
       {
         "fuel": "LNG",
-        "value": 41
+        "value": 40
       },
       {
         "fuel": "Coal",
-        "value": 21
+        "value": 17
       },
       {
         "fuel": "Renew",
@@ -97,26 +97,26 @@
         "index": "0",
         "type": "Hidroelectricas",
         "name": "Dos Bocas",
-        "siteTotalMw": 0.01,
+        "siteTotalMw": 10.22,
         "units": [
           {
             "index": "0",
             "name": "Hidro 1",
-            "mw": 0,
+            "mw": 0.03,
             "mvar": null,
             "cost": 0
           },
           {
             "index": "1",
             "name": "Hidro 2",
-            "mw": 0,
+            "mw": 5.14,
             "mvar": null,
             "cost": 0
           },
           {
             "index": "2",
             "name": "Hidro 3",
-            "mw": 0.01,
+            "mw": 5.05,
             "mvar": null,
             "cost": 0
           }
@@ -242,7 +242,7 @@
         "index": "5",
         "type": "Hidroelectricas",
         "name": "Yauco",
-        "siteTotalMw": 0,
+        "siteTotalMw": 2.15,
         "units": [
           {
             "index": "0",
@@ -261,7 +261,7 @@
           {
             "index": "2",
             "name": "Hidro 3",
-            "mw": 0,
+            "mw": 2.17,
             "mvar": null,
             "cost": 0
           }
@@ -276,7 +276,7 @@
           {
             "index": "0",
             "name": "Unit 1",
-            "mw": 205,
+            "mw": 204,
             "mvar": null,
             "cost": 6.48
           },
@@ -293,28 +293,28 @@
         "index": "7",
         "type": "COGEN",
         "name": "Ecoelectrica",
-        "siteTotalMw": 454,
+        "siteTotalMw": 571,
         "units": [
           {
             "index": "0",
             "name": "Gas 1",
-            "mw": 154.7,
+            "mw": 179.18,
             "mvar": null,
-            "cost": 7.07
+            "cost": 7.14
           },
           {
             "index": "1",
             "name": "Gas 2",
-            "mw": 156.18,
+            "mw": 171.63,
             "mvar": null,
-            "cost": 7.07
+            "cost": 7.14
           },
           {
             "index": "2",
             "name": "STG",
-            "mw": 145.69,
+            "mw": 220.58,
             "mvar": null,
-            "cost": 7.07
+            "cost": 7.14
           }
         ]
       },
@@ -322,12 +322,12 @@
         "index": "8",
         "type": "Turbina de Gas",
         "name": "Estaciones GT",
-        "siteTotalMw": 133.84,
+        "siteTotalMw": 171.6,
         "units": [
           {
             "index": "0",
             "name": "Palo Seco",
-            "mw": 31.63,
+            "mw": 31.53,
             "mvar": null,
             "cost": 0
           },
@@ -341,23 +341,23 @@
           {
             "index": "2",
             "name": "Costa Sur",
-            "mw": 0.02,
-            "mvar": null,
-            "cost": 18.55
-          },
-          {
-            "index": "3",
-            "name": "Jobos",
-            "mw": 0.05,
+            "mw": 0,
             "mvar": null,
             "cost": 0
           },
           {
+            "index": "3",
+            "name": "Jobos",
+            "mw": 18.78,
+            "mvar": null,
+            "cost": 36.34
+          },
+          {
             "index": "4",
             "name": "Daguao",
-            "mw": 1.09,
+            "mw": 14.53,
             "mvar": null,
-            "cost": 130.61
+            "cost": 43.96
           },
           {
             "index": "5",
@@ -369,7 +369,7 @@
           {
             "index": "6",
             "name": "Aguirre",
-            "mw": 0.02,
+            "mw": 0,
             "mvar": null,
             "cost": 0
           },
@@ -383,7 +383,7 @@
           {
             "index": "8",
             "name": "FEMA GT SJ",
-            "mw": 101.04,
+            "mw": 106.36,
             "mvar": null,
             "cost": 32
           }
@@ -393,7 +393,7 @@
         "index": "9",
         "type": "Turbina de Gas",
         "name": "Mayaguez",
-        "siteTotalMw": 86.8,
+        "siteTotalMw": 86,
         "units": [
           {
             "index": "0",
@@ -405,23 +405,23 @@
           {
             "index": "1",
             "name": "Gas 2",
-            "mw": 22.4,
+            "mw": 22.1,
             "mvar": null,
-            "cost": 40.98
+            "cost": 41.2
           },
           {
             "index": "2",
             "name": "Gas 3",
-            "mw": 42.07,
+            "mw": 41.7,
             "mvar": null,
-            "cost": 33.91
+            "cost": 33.96
           },
           {
             "index": "3",
             "name": "Gas 4",
-            "mw": 22.5,
+            "mw": 22.4,
             "mvar": null,
-            "cost": 40.22
+            "cost": 40.4
           }
         ]
       },
@@ -429,28 +429,28 @@
         "index": "10",
         "type": "Turbina de Gas",
         "name": "Cambalache",
-        "siteTotalMw": 52.85,
+        "siteTotalMw": 150.25,
         "units": [
           {
             "index": "0",
             "name": "Gas 1",
-            "mw": 0.2,
+            "mw": 0.1,
             "mvar": null,
             "cost": 0
           },
           {
             "index": "1",
             "name": "Gas 2",
-            "mw": 1.82,
+            "mw": 75.84,
             "mvar": null,
-            "cost": 305.84
+            "cost": 33.67
           },
           {
             "index": "2",
             "name": "Gas 3",
-            "mw": 50.79,
+            "mw": 75.05,
             "mvar": null,
-            "cost": 36.96
+            "cost": 33.76
           }
         ]
       },
@@ -458,7 +458,7 @@
         "index": "11",
         "type": "Ciclo Combinado",
         "name": "San Juan",
-        "siteTotalMw": 110.7,
+        "siteTotalMw": 159.5,
         "units": [
           {
             "index": "0",
@@ -477,16 +477,16 @@
           {
             "index": "2",
             "name": "CTG 6",
-            "mw": 110.8,
+            "mw": 159.4,
             "mvar": null,
-            "cost": 34.07
+            "cost": 31.42
           },
           {
             "index": "3",
             "name": "STG 6",
             "mw": 0,
             "mvar": null,
-            "cost": 34.07
+            "cost": 31.42
           }
         ]
       },
@@ -494,14 +494,14 @@
         "index": "12",
         "type": "Ciclo Combinado",
         "name": "Aguirre Stag 1",
-        "siteTotalMw": 59.91,
+        "siteTotalMw": 81.21,
         "units": [
           {
             "index": "0",
             "name": "Gas 1",
-            "mw": 29.81,
+            "mw": 30.76,
             "mvar": null,
-            "cost": 39.36
+            "cost": 39.77
           },
           {
             "index": "1",
@@ -520,9 +520,9 @@
           {
             "index": "3",
             "name": "Gas 4",
-            "mw": 30.51,
+            "mw": 49.42,
             "mvar": null,
-            "cost": 39.93
+            "cost": 35.32
           },
           {
             "index": "4",
@@ -537,7 +537,7 @@
         "index": "13",
         "type": "Ciclo Combinado",
         "name": "Aguirre Stag 2",
-        "siteTotalMw": 31.89,
+        "siteTotalMw": 81.68,
         "units": [
           {
             "index": "0",
@@ -549,9 +549,9 @@
           {
             "index": "1",
             "name": "Gas 2",
-            "mw": 29.43,
+            "mw": 49.06,
             "mvar": null,
-            "cost": 40.18
+            "cost": 35.3
           },
           {
             "index": "2",
@@ -563,9 +563,9 @@
           {
             "index": "3",
             "name": "Gas 4",
-            "mw": 0,
+            "mw": 30.35,
             "mvar": null,
-            "cost": 0
+            "cost": 39.81
           },
           {
             "index": "4",
@@ -606,7 +606,7 @@
           {
             "index": "3",
             "name": "Unit 10",
-            "mw": -0.07,
+            "mw": 0,
             "mvar": null,
             "cost": 0
           }
@@ -616,7 +616,7 @@
         "index": "15",
         "type": "Vapor",
         "name": "Palo Seco",
-        "siteTotalMw": 290.44,
+        "siteTotalMw": 295.65,
         "units": [
           {
             "index": "0",
@@ -635,16 +635,16 @@
           {
             "index": "2",
             "name": "Unit 3",
-            "mw": 131.39,
+            "mw": 155.63,
             "mvar": null,
-            "cost": 18.25
+            "cost": 17.68
           },
           {
             "index": "3",
             "name": "Unit 4",
-            "mw": 131.07,
+            "mw": 140.24,
             "mvar": null,
-            "cost": 18.25
+            "cost": 18.07
           }
         ]
       },
@@ -652,7 +652,7 @@
         "index": "16",
         "type": "Vapor",
         "name": "Aguirre",
-        "siteTotalMw": 107.48,
+        "siteTotalMw": 108.07,
         "units": [
           {
             "index": "0",
@@ -664,9 +664,9 @@
           {
             "index": "1",
             "name": "Unit 2",
-            "mw": 107.19,
+            "mw": 107.82,
             "mvar": null,
-            "cost": 25.85
+            "cost": 25.82
           }
         ]
       },
@@ -674,7 +674,7 @@
         "index": "17",
         "type": "Vapor",
         "name": "Costa Sur",
-        "siteTotalMw": 274.28,
+        "siteTotalMw": 324.96,
         "units": [
           {
             "index": "0",
@@ -686,7 +686,7 @@
           {
             "index": "1",
             "name": "Unit 4",
-            "mw": 0,
+            "mw": -0.06,
             "mvar": null,
             "cost": 0
           },
@@ -700,9 +700,9 @@
           {
             "index": "3",
             "name": "Unit 6",
-            "mw": 265.3,
+            "mw": 326.82,
             "mvar": null,
-            "cost": 10.3
+            "cost": 9.82
           }
         ]
       },
@@ -710,7 +710,7 @@
         "index": "18",
         "type": "Renovable",
         "name": "Wind",
-        "siteTotalMw": 22.6,
+        "siteTotalMw": 18.7,
         "units": [
           {
             "index": "0",
@@ -722,7 +722,7 @@
           {
             "index": "1",
             "name": "Punta Lima",
-            "mw": 21.95,
+            "mw": 19,
             "mvar": null,
             "cost": 14.7
           }
@@ -732,26 +732,26 @@
         "index": "19",
         "type": "Renovable",
         "name": "Solar",
-        "siteTotalMw": 0,
+        "siteTotalMw": -0.14,
         "units": [
           {
             "index": "0",
             "name": "San Fermin",
-            "mw": 0,
+            "mw": 0.01,
             "mvar": null,
             "cost": 0
           },
           {
             "index": "1",
             "name": "Ilumina",
-            "mw": -0.04,
+            "mw": -0.07,
             "mvar": null,
             "cost": 0
           },
           {
             "index": "2",
             "name": "Horizon",
-            "mw": 0,
+            "mw": 0.01,
             "mvar": null,
             "cost": 0
           },
@@ -765,14 +765,14 @@
           {
             "index": "4",
             "name": "Oriana",
-            "mw": 0.21,
+            "mw": 0,
             "mvar": null,
             "cost": 0
           },
           {
             "index": "5",
             "name": "Fonroche",
-            "mw": 0,
+            "mw": 0.03,
             "mvar": null,
             "cost": 0
           }
@@ -782,12 +782,12 @@
         "index": "20",
         "type": "Renovable",
         "name": "Landfill",
-        "siteTotalMw": 2.04,
+        "siteTotalMw": 2.59,
         "units": [
           {
             "index": "0",
             "name": "Toa Baja",
-            "mw": 0.04,
+            "mw": 0.6,
             "mvar": null,
             "cost": 0
           },
@@ -804,14 +804,14 @@
         "index": "21",
         "type": "Turbina de Gas",
         "name": "Palo Seco",
-        "siteTotalMw": 31.66,
+        "siteTotalMw": 31.53,
         "units": [
           {
             "index": "0",
             "name": "CT Block 1",
-            "mw": 31.4,
+            "mw": 31.6,
             "mvar": null,
-            "cost": 35.22
+            "cost": 35.47
           },
           {
             "index": "1",
@@ -830,16 +830,16 @@
           {
             "index": "3",
             "name": "GT1",
-            "mw": 15.1,
+            "mw": 15,
             "mvar": null,
-            "cost": 38.69
+            "cost": 38.76
           },
           {
             "index": "4",
             "name": "GT2",
-            "mw": 16.5,
+            "mw": 16,
             "mvar": null,
-            "cost": 32.04
+            "cost": 32.1
           },
           {
             "index": "5",
@@ -858,7 +858,7 @@
           {
             "index": "7",
             "name": "GT5",
-            "mw": 0.03,
+            "mw": 0,
             "mvar": null,
             "cost": 0
           },
@@ -875,7 +875,7 @@
         "index": "22",
         "type": "Turbina de Gas",
         "name": "Aguirre",
-        "siteTotalMw": 0.02,
+        "siteTotalMw": 0,
         "units": [
           {
             "index": "0",
@@ -887,7 +887,7 @@
           {
             "index": "1",
             "name": "GT2",
-            "mw": 0.02,
+            "mw": 0,
             "mvar": null,
             "cost": 0
           }
@@ -897,12 +897,12 @@
         "index": "23",
         "type": "Turbina de Gas",
         "name": "Costa Sur",
-        "siteTotalMw": 0.02,
+        "siteTotalMw": 0,
         "units": [
           {
             "index": "0",
             "name": "GT1",
-            "mw": 0.02,
+            "mw": 0,
             "mvar": null,
             "cost": 18.55
           },
@@ -920,30 +920,30 @@
   "levels": {
     "status": "live",
     "sourceUrl": "https://operationdata.prepa.pr.gov/dataLevels.js",
-    "fetchedAt": "2026-12-14T05:51:37.643Z",
-    "lastSuccessAt": "2026-12-14T05:51:37.643Z",
-    "observedAtRaw": "12/14/2026 1:47:42 AM",
+    "fetchedAt": "2026-12-14T23:36:23.525Z",
+    "lastSuccessAt": "2026-12-14T23:36:23.525Z",
+    "observedAtRaw": "12/14/2026 7:31:11 PM",
     "reservoirs": [
       {
         "id": "carite",
-        "reading": 542.92,
-        "readingRaw": "542.92",
-        "difference": -0.01,
-        "differenceRaw": "-0.01"
+        "reading": 542.93,
+        "readingRaw": "542.93",
+        "difference": 0.02,
+        "differenceRaw": "+0.02"
       },
       {
         "id": "patillas",
-        "reading": 61.62,
-        "readingRaw": "61.62",
-        "difference": 0.01,
-        "differenceRaw": "+0.01"
+        "reading": 61.65,
+        "readingRaw": "61.65",
+        "difference": 0.07,
+        "differenceRaw": "+0.07"
       },
       {
         "id": "guineo",
-        "reading": 902.43,
-        "readingRaw": "902.43",
+        "reading": 902.42,
+        "readingRaw": "902.42",
         "difference": 0,
-        "differenceRaw": "=0"
+        "differenceRaw": "0.00"
       },
       {
         "id": "matrullas",
@@ -954,1513 +954,1513 @@
       },
       {
         "id": "guayabal",
-        "reading": 103.49,
-        "readingRaw": "103.49",
+        "reading": 103.47,
+        "readingRaw": "103.47",
         "difference": -0.02,
         "differenceRaw": "-0.02"
       },
       {
         "id": "garzas",
-        "reading": 735.87,
-        "readingRaw": "735.87",
+        "reading": 735.88,
+        "readingRaw": "735.88",
         "difference": 0.04,
         "differenceRaw": "+0.04"
       },
       {
         "id": "guayo",
-        "reading": 443.91,
-        "readingRaw": "443.91",
+        "reading": 443.71,
+        "readingRaw": "443.71",
         "difference": -0.26,
         "differenceRaw": "-0.26"
       },
       {
         "id": "lucchetti",
-        "reading": 172.29,
-        "readingRaw": "172.29",
-        "difference": 0.27,
-        "differenceRaw": "+0.27"
+        "reading": 172.43,
+        "readingRaw": "172.43",
+        "difference": 0.35,
+        "differenceRaw": "+0.35"
       },
       {
         "id": "loco",
-        "reading": 69.53,
-        "readingRaw": "69.53",
-        "difference": -0.13,
-        "differenceRaw": "-0.13"
+        "reading": 69.72,
+        "readingRaw": "69.72",
+        "difference": -0.46,
+        "differenceRaw": "-0.46"
       },
       {
         "id": "dosbocas",
-        "reading": 89.07,
-        "readingRaw": "89.07",
-        "difference": -0.19,
-        "differenceRaw": "-0.19"
+        "reading": 89.01,
+        "readingRaw": "89.01",
+        "difference": -0.22,
+        "differenceRaw": "-0.22"
       },
       {
         "id": "caonillas",
-        "reading": 251.77,
-        "readingRaw": "251.77",
+        "reading": 251.78,
+        "readingRaw": "251.78",
         "difference": 0,
-        "differenceRaw": "=0"
+        "differenceRaw": "0.00"
       },
       {
         "id": "guajataca",
-        "reading": 195.93,
-        "readingRaw": "195.93",
-        "difference": -0.02,
-        "differenceRaw": "-0.02"
+        "reading": 195.92,
+        "readingRaw": "195.92",
+        "difference": -0.03,
+        "differenceRaw": "-0.03"
       }
     ]
   },
   "history": {
     "status": "live",
     "sourceUrl": "https://operationdata.prepa.pr.gov/dataGraph.js",
-    "fetchedAt": "2026-12-14T05:51:37.644Z",
-    "lastSuccessAt": "2026-12-14T05:51:37.644Z",
-    "observedAtRaw": "78Hour01:50FrequencyGenerationHour01:55FrequencyGenerationHour02:00FrequencyGenerationHour02:05FrequencyGenerationHour02:10FrequencyGenerationHour02:15FrequencyGenerationHour02:20FrequencyGenerationHour02:25FrequencyGenerationHour02:30FrequencyGenerationHour02:35FrequencyGenerationHour02:40FrequencyGenerationHour02:45FrequencyGenerationHour02:50FrequencyGenerationHour02:55FrequencyGenerationHour03:00FrequencyGenerationHour03:05FrequencyGenerationHour03:10FrequencyGenerationHour03:15FrequencyGenerationHour03:20FrequencyGenerationHour03:25FrequencyGenerationHour03:30FrequencyGenerationHour03:35FrequencyGenerationHour03:40FrequencyGenerationHour03:45FrequencyGenerationHour03:50FrequencyGenerationHour03:55FrequencyGenerationHour04:00FrequencyGenerationHour04:05FrequencyGenerationHour04:10FrequencyGenerationHour04:15FrequencyGenerationHour04:20FrequencyGenerationHour04:25FrequencyGenerationHour04:30FrequencyGenerationHour04:35FrequencyGenerationHour04:40FrequencyGenerationHour04:45FrequencyGenerationHour04:50FrequencyGenerationHour04:55FrequencyGenerationHour05:00FrequencyGenerationHour05:05FrequencyGenerationHour05:10FrequencyGenerationHour05:15FrequencyGenerationHour05:20FrequencyGenerationHour05:25FrequencyGenerationHour05:30FrequencyGenerationHour05:35FrequencyGenerationHour05:40FrequencyGenerationHour05:45FrequencyGenerationHour05:50FrequencyGenerationHour05:55FrequencyGenerationHour06:00FrequencyGenerationHour06:05FrequencyGenerationHour06:10FrequencyGenerationHour06:15FrequencyGenerationHour06:20FrequencyGenerationHour06:25FrequencyGenerationHour06:30FrequencyGenerationHour06:35FrequencyGenerationHour06:40FrequencyGenerationHour06:45FrequencyGenerationHour06:50FrequencyGenerationHour06:55FrequencyGenerationHour07:00FrequencyGenerationHour07:05FrequencyGenerationHour07:10FrequencyGenerationHour07:15FrequencyGenerationHour07:20FrequencyGenerationHour07:25FrequencyGenerationHour07:30FrequencyGenerationHour07:35FrequencyGenerationHour07:40FrequencyGenerationHour07:45FrequencyGenerationHour07:50FrequencyGenerationHour07:55FrequencyGenerationHour08:00FrequencyGenerationHour08:05FrequencyGenerationHour08:10FrequencyGenerationHour08:15FrequencyGenerationHour08:20FrequencyGenerationHour08:25FrequencyGenerationHour08:30FrequencyGenerationHour08:35FrequencyGenerationHour08:40FrequencyGenerationHour08:45FrequencyGenerationHour08:50FrequencyGenerationHour08:55FrequencyGenerationHour09:00FrequencyGenerationHour09:05FrequencyGenerationHour09:10FrequencyGenerationHour09:15FrequencyGenerationHour09:20FrequencyGenerationHour09:25FrequencyGenerationHour09:30FrequencyGenerationHour09:35FrequencyGenerationHour09:40FrequencyGenerationHour09:45FrequencyGenerationHour09:50FrequencyGenerationHour09:55FrequencyGenerationHour10:00FrequencyGenerationHour10:05FrequencyGenerationHour10:10FrequencyGenerationHour10:15FrequencyGenerationHour10:20FrequencyGenerationHour10:25FrequencyGenerationHour10:30FrequencyGenerationHour10:35FrequencyGenerationHour10:40FrequencyGenerationHour10:45FrequencyGenerationHour10:50FrequencyGenerationHour10:55FrequencyGenerationHour11:00FrequencyGenerationHour11:05FrequencyGenerationHour11:10FrequencyGenerationHour11:15FrequencyGenerationHour11:20FrequencyGenerationHour11:25FrequencyGenerationHour11:30FrequencyGenerationHour11:35FrequencyGenerationHour11:40FrequencyGenerationHour11:45FrequencyGenerationHour11:50FrequencyGenerationHour11:55FrequencyGenerationHour12:00FrequencyGenerationHour12:05FrequencyGenerationHour12:10FrequencyGenerationHour12:15FrequencyGenerationHour12:20FrequencyGenerationHour12:25FrequencyGenerationHour12:30FrequencyGenerationHour12:35FrequencyGenerationHour12:40FrequencyGenerationHour12:45FrequencyGenerationHour12:50FrequencyGenerationHour12:55FrequencyGenerationHour13:00FrequencyGenerationHour13:05FrequencyGenerationHour13:10FrequencyGenerationHour13:15FrequencyGenerationHour13:20FrequencyGenerationHour13:25FrequencyGenerationHour13:30FrequencyGenerationHour13:35FrequencyGenerationHour13:40FrequencyGenerationHour13:45FrequencyGenerationHour13:50FrequencyGenerationHour13:55FrequencyGenerationHour14:00FrequencyGenerationHour14:05FrequencyGenerationHour14:10FrequencyGenerationHour14:15FrequencyGenerationHour14:20FrequencyGenerationHour14:25FrequencyGenerationHour14:30FrequencyGenerationHour14:35FrequencyGenerationHour14:40FrequencyGenerationHour14:45FrequencyGenerationHour14:50FrequencyGenerationHour14:55FrequencyGenerationHour15:00FrequencyGenerationHour15:05FrequencyGenerationHour15:10FrequencyGenerationHour15:15FrequencyGenerationHour15:20FrequencyGenerationHour15:25FrequencyGenerationHour15:30FrequencyGenerationHour15:35FrequencyGenerationHour15:40FrequencyGenerationHour15:45FrequencyGenerationHour15:50FrequencyGenerationHour15:55FrequencyGenerationHour16:00FrequencyGenerationHour16:05FrequencyGenerationHour16:10FrequencyGenerationHour16:15FrequencyGenerationHour16:20FrequencyGenerationHour16:25FrequencyGenerationHour16:30FrequencyGenerationHour16:35FrequencyGenerationHour16:40FrequencyGenerationHour16:45FrequencyGenerationHour16:50FrequencyGenerationHour16:55FrequencyGenerationHour17:00FrequencyGenerationHour17:05FrequencyGenerationHour17:10FrequencyGenerationHour17:15FrequencyGenerationHour17:20FrequencyGenerationHour17:25FrequencyGenerationHour17:30FrequencyGenerationHour17:35FrequencyGenerationHour17:40FrequencyGenerationHour17:45FrequencyGenerationHour17:50FrequencyGenerationHour17:55FrequencyGenerationHour18:00FrequencyGenerationHour18:05FrequencyGenerationHour18:10FrequencyGenerationHour18:15FrequencyGenerationHour18:20FrequencyGenerationHour18:25FrequencyGenerationHour18:30FrequencyGenerationHour18:35FrequencyGenerationHour18:40FrequencyGenerationHour18:45FrequencyGenerationHour18:50FrequencyGenerationHour18:55FrequencyGenerationHour19:00FrequencyGenerationHour19:05FrequencyGenerationHour19:10FrequencyGenerationHour19:15FrequencyGenerationHour19:20FrequencyGenerationHour19:25FrequencyGenerationHour19:30FrequencyGenerationHour19:35FrequencyGenerationHour19:40FrequencyGenerationHour19:45FrequencyGenerationHour19:50FrequencyGenerationHour19:55FrequencyGenerationHour20:00FrequencyGenerationHour20:05FrequencyGenerationHour20:10FrequencyGenerationHour20:15FrequencyGenerationHour20:20FrequencyGenerationHour20:25FrequencyGenerationHour20:30FrequencyGenerationHour20:35FrequencyGenerationHour20:40FrequencyGenerationHour20:45FrequencyGenerationHour20:50FrequencyGenerationHour20:55FrequencyGenerationHour21:00FrequencyGenerationHour21:05FrequencyGenerationHour21:10FrequencyGenerationHour21:15FrequencyGenerationHour21:20FrequencyGenerationHour21:25FrequencyGenerationHour21:30FrequencyGenerationHour21:35FrequencyGenerationHour21:40FrequencyGenerationHour21:45FrequencyGenerationHour21:50FrequencyGenerationHour21:55FrequencyGenerationHour22:00FrequencyGenerationHour22:05FrequencyGenerationHour22:10FrequencyGenerationHour22:15FrequencyGenerationHour22:20FrequencyGenerationHour22:25FrequencyGenerationHour22:30FrequencyGenerationHour22:35FrequencyGenerationHour22:40FrequencyGenerationHour22:45FrequencyGenerationHour22:50FrequencyGenerationHour22:55FrequencyGenerationHour23:00FrequencyGenerationHour23:05FrequencyGenerationHour23:10FrequencyGenerationHour23:15FrequencyGenerationHour23:20FrequencyGenerationHour23:25FrequencyGenerationHour23:30FrequencyGenerationHour23:35FrequencyGenerationHour23:40FrequencyGenerationHour23:45FrequencyGenerationHour23:50FrequencyGenerationHour23:55FrequencyGenerationHour00:00FrequencyGenerationHour00:05FrequencyGenerationHour00:10FrequencyGenerationHour00:15FrequencyGenerationHour00:20FrequencyGenerationHour00:25FrequencyGenerationHour00:30FrequencyGenerationHour00:35FrequencyGenerationHour00:40FrequencyGenerationHour00:45FrequencyGenerationHour00:50FrequencyGenerationHour00:55FrequencyGenerationHour01:00FrequencyGenerationHour01:05FrequencyGenerationHour01:10FrequencyGenerationHour01:15FrequencyGenerationHour01:20FrequencyGenerationHour01:25FrequencyGenerationHour01:30FrequencyGenerationHour01:35FrequencyGenerationHour01:40FrequencyGenerationHour01:45FrequencyGenerationHour01:50FrequencyGeneration",
+    "fetchedAt": "2026-12-14T23:36:23.526Z",
+    "lastSuccessAt": "2026-12-14T23:36:23.526Z",
+    "observedAtRaw": "80Hour19:33FrequencyGenerationHour19:38FrequencyGenerationHour19:43FrequencyGenerationHour19:48FrequencyGenerationHour19:53FrequencyGenerationHour19:58FrequencyGenerationHour20:03FrequencyGenerationHour20:08FrequencyGenerationHour20:13FrequencyGenerationHour20:18FrequencyGenerationHour20:23FrequencyGenerationHour20:28FrequencyGenerationHour20:33FrequencyGenerationHour20:38FrequencyGenerationHour20:43FrequencyGenerationHour20:48FrequencyGenerationHour20:53FrequencyGenerationHour20:58FrequencyGenerationHour21:03FrequencyGenerationHour21:08FrequencyGenerationHour21:13FrequencyGenerationHour21:18FrequencyGenerationHour21:23FrequencyGenerationHour21:28FrequencyGenerationHour21:33FrequencyGenerationHour21:38FrequencyGenerationHour21:43FrequencyGenerationHour21:48FrequencyGenerationHour21:53FrequencyGenerationHour21:58FrequencyGenerationHour22:03FrequencyGenerationHour22:08FrequencyGenerationHour22:13FrequencyGenerationHour22:18FrequencyGenerationHour22:23FrequencyGenerationHour22:28FrequencyGenerationHour22:33FrequencyGenerationHour22:38FrequencyGenerationHour22:43FrequencyGenerationHour22:48FrequencyGenerationHour22:53FrequencyGenerationHour22:58FrequencyGenerationHour23:03FrequencyGenerationHour23:08FrequencyGenerationHour23:13FrequencyGenerationHour23:18FrequencyGenerationHour23:23FrequencyGenerationHour23:28FrequencyGenerationHour23:33FrequencyGenerationHour23:38FrequencyGenerationHour23:43FrequencyGenerationHour23:48FrequencyGenerationHour23:53FrequencyGenerationHour23:58FrequencyGenerationHour00:03FrequencyGenerationHour00:08FrequencyGenerationHour00:13FrequencyGenerationHour00:18FrequencyGenerationHour00:23FrequencyGenerationHour00:28FrequencyGenerationHour00:33FrequencyGenerationHour00:38FrequencyGenerationHour00:43FrequencyGenerationHour00:48FrequencyGenerationHour00:53FrequencyGenerationHour00:58FrequencyGenerationHour01:03FrequencyGenerationHour01:08FrequencyGenerationHour01:13FrequencyGenerationHour01:18FrequencyGenerationHour01:23FrequencyGenerationHour01:28FrequencyGenerationHour01:33FrequencyGenerationHour01:38FrequencyGenerationHour01:43FrequencyGenerationHour01:48FrequencyGenerationHour01:53FrequencyGenerationHour01:58FrequencyGenerationHour02:03FrequencyGenerationHour02:08FrequencyGenerationHour02:13FrequencyGenerationHour02:18FrequencyGenerationHour02:23FrequencyGenerationHour02:28FrequencyGenerationHour02:33FrequencyGenerationHour02:38FrequencyGenerationHour02:43FrequencyGenerationHour02:48FrequencyGenerationHour02:53FrequencyGenerationHour02:58FrequencyGenerationHour03:03FrequencyGenerationHour03:08FrequencyGenerationHour03:13FrequencyGenerationHour03:18FrequencyGenerationHour03:23FrequencyGenerationHour03:28FrequencyGenerationHour03:33FrequencyGenerationHour03:38FrequencyGenerationHour03:43FrequencyGenerationHour03:48FrequencyGenerationHour03:53FrequencyGenerationHour03:58FrequencyGenerationHour04:03FrequencyGenerationHour04:08FrequencyGenerationHour04:13FrequencyGenerationHour04:18FrequencyGenerationHour04:23FrequencyGenerationHour04:28FrequencyGenerationHour04:33FrequencyGenerationHour04:38FrequencyGenerationHour04:43FrequencyGenerationHour04:48FrequencyGenerationHour04:53FrequencyGenerationHour04:58FrequencyGenerationHour05:03FrequencyGenerationHour05:08FrequencyGenerationHour05:13FrequencyGenerationHour05:18FrequencyGenerationHour05:23FrequencyGenerationHour05:28FrequencyGenerationHour05:33FrequencyGenerationHour05:38FrequencyGenerationHour05:43FrequencyGenerationHour05:48FrequencyGenerationHour05:53FrequencyGenerationHour05:58FrequencyGenerationHour06:03FrequencyGenerationHour06:08FrequencyGenerationHour06:13FrequencyGenerationHour06:18FrequencyGenerationHour06:23FrequencyGenerationHour06:28FrequencyGenerationHour06:33FrequencyGenerationHour06:38FrequencyGenerationHour06:43FrequencyGenerationHour06:48FrequencyGenerationHour06:53FrequencyGenerationHour06:58FrequencyGenerationHour07:03FrequencyGenerationHour07:08FrequencyGenerationHour07:13FrequencyGenerationHour07:18FrequencyGenerationHour07:23FrequencyGenerationHour07:28FrequencyGenerationHour07:33FrequencyGenerationHour07:38FrequencyGenerationHour07:43FrequencyGenerationHour07:48FrequencyGenerationHour07:53FrequencyGenerationHour07:58FrequencyGenerationHour08:03FrequencyGenerationHour08:08FrequencyGenerationHour08:13FrequencyGenerationHour08:18FrequencyGenerationHour08:23FrequencyGenerationHour08:28FrequencyGenerationHour08:33FrequencyGenerationHour08:38FrequencyGenerationHour08:43FrequencyGenerationHour08:48FrequencyGenerationHour08:53FrequencyGenerationHour08:58FrequencyGenerationHour09:03FrequencyGenerationHour09:08FrequencyGenerationHour09:13FrequencyGenerationHour09:18FrequencyGenerationHour09:23FrequencyGenerationHour09:28FrequencyGenerationHour09:33FrequencyGenerationHour09:38FrequencyGenerationHour09:43FrequencyGenerationHour09:48FrequencyGenerationHour09:53FrequencyGenerationHour09:58FrequencyGenerationHour10:03FrequencyGenerationHour10:08FrequencyGenerationHour10:13FrequencyGenerationHour10:18FrequencyGenerationHour10:23FrequencyGenerationHour10:28FrequencyGenerationHour10:33FrequencyGenerationHour10:38FrequencyGenerationHour10:43FrequencyGenerationHour10:48FrequencyGenerationHour10:53FrequencyGenerationHour10:58FrequencyGenerationHour11:03FrequencyGenerationHour11:08FrequencyGenerationHour11:13FrequencyGenerationHour11:18FrequencyGenerationHour11:23FrequencyGenerationHour11:28FrequencyGenerationHour11:33FrequencyGenerationHour11:38FrequencyGenerationHour11:43FrequencyGenerationHour11:48FrequencyGenerationHour11:53FrequencyGenerationHour11:58FrequencyGenerationHour12:03FrequencyGenerationHour12:08FrequencyGenerationHour12:13FrequencyGenerationHour12:18FrequencyGenerationHour12:23FrequencyGenerationHour12:28FrequencyGenerationHour12:33FrequencyGenerationHour12:38FrequencyGenerationHour12:43FrequencyGenerationHour12:48FrequencyGenerationHour12:53FrequencyGenerationHour12:58FrequencyGenerationHour13:03FrequencyGenerationHour13:08FrequencyGenerationHour13:13FrequencyGenerationHour13:18FrequencyGenerationHour13:23FrequencyGenerationHour13:28FrequencyGenerationHour13:33FrequencyGenerationHour13:38FrequencyGenerationHour13:43FrequencyGenerationHour13:48FrequencyGenerationHour13:53FrequencyGenerationHour13:58FrequencyGenerationHour14:03FrequencyGenerationHour14:08FrequencyGenerationHour14:13FrequencyGenerationHour14:18FrequencyGenerationHour14:23FrequencyGenerationHour14:28FrequencyGenerationHour14:33FrequencyGenerationHour14:38FrequencyGenerationHour14:43FrequencyGenerationHour14:48FrequencyGenerationHour14:53FrequencyGenerationHour14:58FrequencyGenerationHour15:03FrequencyGenerationHour15:08FrequencyGenerationHour15:13FrequencyGenerationHour15:18FrequencyGenerationHour15:23FrequencyGenerationHour15:28FrequencyGenerationHour15:33FrequencyGenerationHour15:38FrequencyGenerationHour15:43FrequencyGenerationHour15:48FrequencyGenerationHour15:53FrequencyGenerationHour15:58FrequencyGenerationHour16:03FrequencyGenerationHour16:08FrequencyGenerationHour16:13FrequencyGenerationHour16:18FrequencyGenerationHour16:23FrequencyGenerationHour16:28FrequencyGenerationHour16:33FrequencyGenerationHour16:38FrequencyGenerationHour16:43FrequencyGenerationHour16:48FrequencyGenerationHour16:53FrequencyGenerationHour16:58FrequencyGenerationHour17:03FrequencyGenerationHour17:08FrequencyGenerationHour17:13FrequencyGenerationHour17:18FrequencyGenerationHour17:23FrequencyGenerationHour17:28FrequencyGenerationHour17:33FrequencyGenerationHour17:38FrequencyGenerationHour17:43FrequencyGenerationHour17:48FrequencyGenerationHour17:53FrequencyGenerationHour17:58FrequencyGenerationHour18:03FrequencyGenerationHour18:08FrequencyGenerationHour18:13FrequencyGenerationHour18:18FrequencyGenerationHour18:23FrequencyGenerationHour18:28FrequencyGenerationHour18:33FrequencyGenerationHour18:38FrequencyGenerationHour18:43FrequencyGenerationHour18:48FrequencyGenerationHour18:53FrequencyGenerationHour18:58FrequencyGenerationHour19:03FrequencyGenerationHour19:08FrequencyGenerationHour19:13FrequencyGenerationHour19:18FrequencyGenerationHour19:23FrequencyGenerationHour19:28FrequencyGenerationHour19:33FrequencyGeneration",
     "points": [
       {
-        "hour": "01:50",
-        "frequencyHz": 60,
-        "generationMw": 2103.8
+        "hour": "19:33",
+        "frequencyHz": 59.9,
+        "generationMw": 2317.8
       },
       {
-        "hour": "01:55",
+        "hour": "19:38",
+        "frequencyHz": 60,
+        "generationMw": 2321.6
+      },
+      {
+        "hour": "19:43",
         "frequencyHz": 60.1,
-        "generationMw": 2102.4
+        "generationMw": 2331.2
       },
       {
-        "hour": "02:00",
+        "hour": "19:48",
         "frequencyHz": 60,
-        "generationMw": 2093.7
+        "generationMw": 2320.7
       },
       {
-        "hour": "02:05",
-        "frequencyHz": 60.1,
-        "generationMw": 2088.6
-      },
-      {
-        "hour": "02:10",
-        "frequencyHz": 60.1,
-        "generationMw": 2088.8
-      },
-      {
-        "hour": "02:15",
-        "frequencyHz": 60.1,
-        "generationMw": 2081.1
-      },
-      {
-        "hour": "02:20",
-        "frequencyHz": 60,
-        "generationMw": 2076.2
-      },
-      {
-        "hour": "02:25",
-        "frequencyHz": 60,
-        "generationMw": 2049
-      },
-      {
-        "hour": "02:30",
-        "frequencyHz": 60,
-        "generationMw": 2050.4
-      },
-      {
-        "hour": "02:35",
-        "frequencyHz": 60.1,
-        "generationMw": 2059.1
-      },
-      {
-        "hour": "02:40",
+        "hour": "19:53",
         "frequencyHz": 59.9,
-        "generationMw": 2054
+        "generationMw": 2321.3
       },
       {
-        "hour": "02:45",
-        "frequencyHz": 60,
-        "generationMw": 2045.3
-      },
-      {
-        "hour": "02:50",
-        "frequencyHz": 60,
-        "generationMw": 2043.6
-      },
-      {
-        "hour": "02:55",
-        "frequencyHz": 60,
-        "generationMw": 2037.9
-      },
-      {
-        "hour": "03:00",
-        "frequencyHz": 60,
-        "generationMw": 2037.9
-      },
-      {
-        "hour": "03:05",
-        "frequencyHz": 60,
-        "generationMw": 2032
-      },
-      {
-        "hour": "03:10",
-        "frequencyHz": 60,
-        "generationMw": 2029.2
-      },
-      {
-        "hour": "03:15",
-        "frequencyHz": 60,
-        "generationMw": 2026.4
-      },
-      {
-        "hour": "03:20",
-        "frequencyHz": 60,
-        "generationMw": 2020.5
-      },
-      {
-        "hour": "03:25",
-        "frequencyHz": 60.1,
-        "generationMw": 2020
-      },
-      {
-        "hour": "03:30",
-        "frequencyHz": 59.7,
-        "generationMw": 1993
-      },
-      {
-        "hour": "03:35",
-        "frequencyHz": 59.8,
-        "generationMw": 1850.3
-      },
-      {
-        "hour": "03:40",
-        "frequencyHz": 60.3,
-        "generationMw": 1880.4
-      },
-      {
-        "hour": "03:45",
-        "frequencyHz": 60.1,
-        "generationMw": 1909.6
-      },
-      {
-        "hour": "03:50",
-        "frequencyHz": 60,
-        "generationMw": 1931.8
-      },
-      {
-        "hour": "03:55",
-        "frequencyHz": 60.3,
-        "generationMw": 1950.7
-      },
-      {
-        "hour": "04:00",
-        "frequencyHz": 60.2,
-        "generationMw": 1961.7
-      },
-      {
-        "hour": "04:05",
-        "frequencyHz": 60,
-        "generationMw": 1966.7
-      },
-      {
-        "hour": "04:10",
-        "frequencyHz": 60.3,
-        "generationMw": 1974.2
-      },
-      {
-        "hour": "04:15",
-        "frequencyHz": 60.3,
-        "generationMw": 1975.7
-      },
-      {
-        "hour": "04:20",
-        "frequencyHz": 60.3,
-        "generationMw": 1970.1
-      },
-      {
-        "hour": "04:25",
+        "hour": "19:58",
         "frequencyHz": 59.9,
-        "generationMw": 1954.2
+        "generationMw": 2319.7
       },
       {
-        "hour": "04:30",
-        "frequencyHz": 60,
-        "generationMw": 1950.6
-      },
-      {
-        "hour": "04:35",
-        "frequencyHz": 60,
-        "generationMw": 1948.6
-      },
-      {
-        "hour": "04:40",
-        "frequencyHz": 60,
-        "generationMw": 1949.3
-      },
-      {
-        "hour": "04:45",
-        "frequencyHz": 60,
-        "generationMw": 1943.7
-      },
-      {
-        "hour": "04:50",
-        "frequencyHz": 60,
-        "generationMw": 1942.9
-      },
-      {
-        "hour": "04:55",
-        "frequencyHz": 60,
-        "generationMw": 1941.5
-      },
-      {
-        "hour": "05:00",
-        "frequencyHz": 60,
-        "generationMw": 1944
-      },
-      {
-        "hour": "05:05",
+        "hour": "20:03",
         "frequencyHz": 59.9,
-        "generationMw": 1942
+        "generationMw": 2312.6
       },
       {
-        "hour": "05:10",
+        "hour": "20:08",
         "frequencyHz": 59.9,
-        "generationMw": 1946.3
+        "generationMw": 2317.9
       },
       {
-        "hour": "05:15",
-        "frequencyHz": 60,
-        "generationMw": 1944.5
-      },
-      {
-        "hour": "05:20",
-        "frequencyHz": 60,
-        "generationMw": 1943
-      },
-      {
-        "hour": "05:25",
-        "frequencyHz": 60,
-        "generationMw": 1944.8
-      },
-      {
-        "hour": "05:30",
+        "hour": "20:13",
         "frequencyHz": 59.9,
-        "generationMw": 1941.6
+        "generationMw": 2317.6
       },
       {
-        "hour": "05:35",
+        "hour": "20:18",
         "frequencyHz": 60,
-        "generationMw": 1941.3
+        "generationMw": 2315.9
       },
       {
-        "hour": "05:40",
+        "hour": "20:23",
         "frequencyHz": 60,
-        "generationMw": 1937.8
+        "generationMw": 2314.3
       },
       {
-        "hour": "05:45",
+        "hour": "20:28",
         "frequencyHz": 60,
-        "generationMw": 1938
+        "generationMw": 2317.9
       },
       {
-        "hour": "05:50",
-        "frequencyHz": 60.1,
-        "generationMw": 1942.4
-      },
-      {
-        "hour": "05:55",
-        "frequencyHz": 60,
-        "generationMw": 1935.3
-      },
-      {
-        "hour": "06:00",
-        "frequencyHz": 60,
-        "generationMw": 1932.9
-      },
-      {
-        "hour": "06:05",
-        "frequencyHz": 60,
-        "generationMw": 1940.9
-      },
-      {
-        "hour": "06:10",
-        "frequencyHz": 60,
-        "generationMw": 1944.4
-      },
-      {
-        "hour": "06:15",
-        "frequencyHz": 60,
-        "generationMw": 1943.9
-      },
-      {
-        "hour": "06:20",
-        "frequencyHz": 60,
-        "generationMw": 1945.2
-      },
-      {
-        "hour": "06:25",
-        "frequencyHz": 59.9,
-        "generationMw": 1943.3
-      },
-      {
-        "hour": "06:30",
-        "frequencyHz": 60,
-        "generationMw": 1942.5
-      },
-      {
-        "hour": "06:35",
-        "frequencyHz": 60,
-        "generationMw": 1936.9
-      },
-      {
-        "hour": "06:40",
-        "frequencyHz": 60,
-        "generationMw": 1932.8
-      },
-      {
-        "hour": "06:45",
-        "frequencyHz": 60,
-        "generationMw": 1926.1
-      },
-      {
-        "hour": "06:50",
-        "frequencyHz": 60,
-        "generationMw": 1916.9
-      },
-      {
-        "hour": "06:55",
-        "frequencyHz": 60,
-        "generationMw": 1913.5
-      },
-      {
-        "hour": "07:00",
-        "frequencyHz": 60,
-        "generationMw": 1909.9
-      },
-      {
-        "hour": "07:05",
-        "frequencyHz": 59.9,
-        "generationMw": 1907.1
-      },
-      {
-        "hour": "07:10",
-        "frequencyHz": 59.9,
-        "generationMw": 1907
-      },
-      {
-        "hour": "07:15",
-        "frequencyHz": 60,
-        "generationMw": 1908.2
-      },
-      {
-        "hour": "07:20",
-        "frequencyHz": 59.9,
-        "generationMw": 1906.1
-      },
-      {
-        "hour": "07:25",
-        "frequencyHz": 60,
-        "generationMw": 1905.4
-      },
-      {
-        "hour": "07:30",
-        "frequencyHz": 59.9,
-        "generationMw": 1903.5
-      },
-      {
-        "hour": "07:35",
-        "frequencyHz": 60,
-        "generationMw": 1904.5
-      },
-      {
-        "hour": "07:40",
-        "frequencyHz": 60,
-        "generationMw": 1901.5
-      },
-      {
-        "hour": "07:45",
-        "frequencyHz": 60,
-        "generationMw": 1896.3
-      },
-      {
-        "hour": "07:50",
-        "frequencyHz": 60,
-        "generationMw": 1891.1
-      },
-      {
-        "hour": "07:55",
-        "frequencyHz": 60,
-        "generationMw": 1879
-      },
-      {
-        "hour": "08:00",
-        "frequencyHz": 60,
-        "generationMw": 1873.8
-      },
-      {
-        "hour": "08:05",
-        "frequencyHz": 59.9,
-        "generationMw": 1870.5
-      },
-      {
-        "hour": "08:10",
-        "frequencyHz": 60,
-        "generationMw": 1872.2
-      },
-      {
-        "hour": "08:15",
-        "frequencyHz": 60,
-        "generationMw": 1865.6
-      },
-      {
-        "hour": "08:20",
-        "frequencyHz": 60.1,
-        "generationMw": 1861.3
-      },
-      {
-        "hour": "08:25",
-        "frequencyHz": 60,
-        "generationMw": 1845.5
-      },
-      {
-        "hour": "08:30",
-        "frequencyHz": 60,
-        "generationMw": 1830.6
-      },
-      {
-        "hour": "08:35",
-        "frequencyHz": 60.1,
-        "generationMw": 1822.3
-      },
-      {
-        "hour": "08:40",
-        "frequencyHz": 59.9,
-        "generationMw": 1789
-      },
-      {
-        "hour": "08:45",
-        "frequencyHz": 60,
-        "generationMw": 1786.1
-      },
-      {
-        "hour": "08:50",
-        "frequencyHz": 59.9,
-        "generationMw": 1771.7
-      },
-      {
-        "hour": "08:55",
-        "frequencyHz": 59.9,
-        "generationMw": 1761.9
-      },
-      {
-        "hour": "09:00",
-        "frequencyHz": 59.9,
-        "generationMw": 1747
-      },
-      {
-        "hour": "09:05",
-        "frequencyHz": 60,
-        "generationMw": 1749.5
-      },
-      {
-        "hour": "09:10",
-        "frequencyHz": 60,
-        "generationMw": 1734.3
-      },
-      {
-        "hour": "09:15",
-        "frequencyHz": 60.1,
-        "generationMw": 1730.5
-      },
-      {
-        "hour": "09:20",
-        "frequencyHz": 59.9,
-        "generationMw": 1715.4
-      },
-      {
-        "hour": "09:25",
-        "frequencyHz": 60,
-        "generationMw": 1712.9
-      },
-      {
-        "hour": "09:30",
-        "frequencyHz": 60,
-        "generationMw": 1702.1
-      },
-      {
-        "hour": "09:35",
-        "frequencyHz": 60,
-        "generationMw": 1688.3
-      },
-      {
-        "hour": "09:40",
-        "frequencyHz": 60,
-        "generationMw": 1671.6
-      },
-      {
-        "hour": "09:45",
-        "frequencyHz": 60,
-        "generationMw": 1648.3
-      },
-      {
-        "hour": "09:50",
-        "frequencyHz": 60,
-        "generationMw": 1635.9
-      },
-      {
-        "hour": "09:55",
-        "frequencyHz": 59.9,
-        "generationMw": 1630.1
-      },
-      {
-        "hour": "10:00",
-        "frequencyHz": 59.9,
-        "generationMw": 1640.4
-      },
-      {
-        "hour": "10:05",
-        "frequencyHz": 59.9,
-        "generationMw": 1630.5
-      },
-      {
-        "hour": "10:10",
-        "frequencyHz": 60,
-        "generationMw": 1632.6
-      },
-      {
-        "hour": "10:15",
-        "frequencyHz": 60,
-        "generationMw": 1629.8
-      },
-      {
-        "hour": "10:20",
-        "frequencyHz": 60,
-        "generationMw": 1624
-      },
-      {
-        "hour": "10:25",
-        "frequencyHz": 60,
-        "generationMw": 1619.4
-      },
-      {
-        "hour": "10:30",
-        "frequencyHz": 60,
-        "generationMw": 1608
-      },
-      {
-        "hour": "10:35",
-        "frequencyHz": 60,
-        "generationMw": 1596.2
-      },
-      {
-        "hour": "10:40",
-        "frequencyHz": 60,
-        "generationMw": 1595.3
-      },
-      {
-        "hour": "10:45",
-        "frequencyHz": 60,
-        "generationMw": 1589.2
-      },
-      {
-        "hour": "10:50",
-        "frequencyHz": 59.9,
-        "generationMw": 1597.4
-      },
-      {
-        "hour": "10:55",
-        "frequencyHz": 60,
-        "generationMw": 1593
-      },
-      {
-        "hour": "11:00",
-        "frequencyHz": 59.9,
-        "generationMw": 1586.6
-      },
-      {
-        "hour": "11:05",
-        "frequencyHz": 60,
-        "generationMw": 1588.7
-      },
-      {
-        "hour": "11:10",
-        "frequencyHz": 60,
-        "generationMw": 1593.4
-      },
-      {
-        "hour": "11:15",
-        "frequencyHz": 60,
-        "generationMw": 1579.1
-      },
-      {
-        "hour": "11:20",
-        "frequencyHz": 60,
-        "generationMw": 1578.5
-      },
-      {
-        "hour": "11:25",
-        "frequencyHz": 60,
-        "generationMw": 1584.7
-      },
-      {
-        "hour": "11:30",
-        "frequencyHz": 59.7,
-        "generationMw": 1582.6
-      },
-      {
-        "hour": "11:35",
-        "frequencyHz": 59.9,
-        "generationMw": 1598.7
-      },
-      {
-        "hour": "11:40",
-        "frequencyHz": 60,
-        "generationMw": 1606
-      },
-      {
-        "hour": "11:45",
-        "frequencyHz": 59.9,
-        "generationMw": 1599.6
-      },
-      {
-        "hour": "11:50",
-        "frequencyHz": 60,
-        "generationMw": 1608
-      },
-      {
-        "hour": "11:55",
-        "frequencyHz": 60,
-        "generationMw": 1606.7
-      },
-      {
-        "hour": "12:00",
-        "frequencyHz": 60,
-        "generationMw": 1610.5
-      },
-      {
-        "hour": "12:05",
-        "frequencyHz": 59.9,
-        "generationMw": 1607.3
-      },
-      {
-        "hour": "12:10",
-        "frequencyHz": 59.8,
-        "generationMw": 1596.1
-      },
-      {
-        "hour": "12:15",
-        "frequencyHz": 59.9,
-        "generationMw": 1606.4
-      },
-      {
-        "hour": "12:20",
-        "frequencyHz": 59.9,
-        "generationMw": 1617
-      },
-      {
-        "hour": "12:25",
-        "frequencyHz": 59.9,
-        "generationMw": 1625.5
-      },
-      {
-        "hour": "12:30",
-        "frequencyHz": 59.9,
-        "generationMw": 1648.9
-      },
-      {
-        "hour": "12:35",
-        "frequencyHz": 60,
-        "generationMw": 1656.3
-      },
-      {
-        "hour": "12:40",
-        "frequencyHz": 59.9,
-        "generationMw": 1683.1
-      },
-      {
-        "hour": "12:45",
-        "frequencyHz": 59.9,
-        "generationMw": 1710.1
-      },
-      {
-        "hour": "12:50",
-        "frequencyHz": 60.1,
-        "generationMw": 1747.2
-      },
-      {
-        "hour": "12:55",
-        "frequencyHz": 60.1,
-        "generationMw": 1757.4
-      },
-      {
-        "hour": "13:00",
-        "frequencyHz": 60.1,
-        "generationMw": 1747.2
-      },
-      {
-        "hour": "13:05",
-        "frequencyHz": 60,
-        "generationMw": 1737.3
-      },
-      {
-        "hour": "13:10",
-        "frequencyHz": 60,
-        "generationMw": 1746.1
-      },
-      {
-        "hour": "13:15",
-        "frequencyHz": 59.9,
-        "generationMw": 1750.6
-      },
-      {
-        "hour": "13:20",
-        "frequencyHz": 59.9,
-        "generationMw": 1767.3
-      },
-      {
-        "hour": "13:25",
-        "frequencyHz": 59.9,
-        "generationMw": 1769.8
-      },
-      {
-        "hour": "13:30",
-        "frequencyHz": 60,
-        "generationMw": 1777.9
-      },
-      {
-        "hour": "13:35",
-        "frequencyHz": 60.1,
-        "generationMw": 1793.2
-      },
-      {
-        "hour": "13:40",
-        "frequencyHz": 60,
-        "generationMw": 1796.5
-      },
-      {
-        "hour": "13:45",
-        "frequencyHz": 60,
-        "generationMw": 1809
-      },
-      {
-        "hour": "13:50",
-        "frequencyHz": 60,
-        "generationMw": 1802.9
-      },
-      {
-        "hour": "13:55",
-        "frequencyHz": 60,
-        "generationMw": 1797
-      },
-      {
-        "hour": "14:00",
-        "frequencyHz": 60,
-        "generationMw": 1784.3
-      },
-      {
-        "hour": "14:05",
-        "frequencyHz": 60.1,
-        "generationMw": 1778
-      },
-      {
-        "hour": "14:10",
-        "frequencyHz": 60.2,
-        "generationMw": 1772.9
-      },
-      {
-        "hour": "14:15",
-        "frequencyHz": 60,
-        "generationMw": 1769.8
-      },
-      {
-        "hour": "14:20",
-        "frequencyHz": 60,
-        "generationMw": 1790.4
-      },
-      {
-        "hour": "14:25",
-        "frequencyHz": 60,
-        "generationMw": 1815.5
-      },
-      {
-        "hour": "14:30",
-        "frequencyHz": 60,
-        "generationMw": 1823.9
-      },
-      {
-        "hour": "14:35",
-        "frequencyHz": 60,
-        "generationMw": 1836
-      },
-      {
-        "hour": "14:40",
-        "frequencyHz": 60.1,
-        "generationMw": 1859.1
-      },
-      {
-        "hour": "14:45",
-        "frequencyHz": 59.9,
-        "generationMw": 1842.3
-      },
-      {
-        "hour": "14:50",
-        "frequencyHz": 60.1,
-        "generationMw": 1849.8
-      },
-      {
-        "hour": "14:55",
-        "frequencyHz": 60,
-        "generationMw": 1857.7
-      },
-      {
-        "hour": "15:00",
-        "frequencyHz": 60,
-        "generationMw": 1872.9
-      },
-      {
-        "hour": "15:05",
-        "frequencyHz": 60,
-        "generationMw": 1872.8
-      },
-      {
-        "hour": "15:10",
-        "frequencyHz": 60,
-        "generationMw": 1877.5
-      },
-      {
-        "hour": "15:15",
-        "frequencyHz": 60,
-        "generationMw": 1876.2
-      },
-      {
-        "hour": "15:20",
-        "frequencyHz": 59.9,
-        "generationMw": 1880.6
-      },
-      {
-        "hour": "15:25",
-        "frequencyHz": 60,
-        "generationMw": 1894
-      },
-      {
-        "hour": "15:30",
-        "frequencyHz": 60,
-        "generationMw": 1925.8
-      },
-      {
-        "hour": "15:35",
-        "frequencyHz": 60,
-        "generationMw": 1920.7
-      },
-      {
-        "hour": "15:40",
-        "frequencyHz": 60,
-        "generationMw": 1946
-      },
-      {
-        "hour": "15:45",
-        "frequencyHz": 59.9,
-        "generationMw": 1963.6
-      },
-      {
-        "hour": "15:50",
-        "frequencyHz": 60,
-        "generationMw": 1987.1
-      },
-      {
-        "hour": "15:55",
-        "frequencyHz": 60,
-        "generationMw": 2008.3
-      },
-      {
-        "hour": "16:00",
-        "frequencyHz": 60.1,
-        "generationMw": 2027.5
-      },
-      {
-        "hour": "16:05",
-        "frequencyHz": 60.1,
-        "generationMw": 2048.6
-      },
-      {
-        "hour": "16:10",
-        "frequencyHz": 60,
-        "generationMw": 2062.6
-      },
-      {
-        "hour": "16:15",
-        "frequencyHz": 60,
-        "generationMw": 2072.7
-      },
-      {
-        "hour": "16:20",
-        "frequencyHz": 60,
-        "generationMw": 2095
-      },
-      {
-        "hour": "16:25",
-        "frequencyHz": 60,
-        "generationMw": 2112.9
-      },
-      {
-        "hour": "16:30",
-        "frequencyHz": 59.9,
-        "generationMw": 2127.6
-      },
-      {
-        "hour": "16:35",
-        "frequencyHz": 60,
-        "generationMw": 2134
-      },
-      {
-        "hour": "16:40",
-        "frequencyHz": 60,
-        "generationMw": 2144.4
-      },
-      {
-        "hour": "16:45",
-        "frequencyHz": 59.9,
-        "generationMw": 2146
-      },
-      {
-        "hour": "16:50",
-        "frequencyHz": 60,
-        "generationMw": 2156.5
-      },
-      {
-        "hour": "16:55",
-        "frequencyHz": 60,
-        "generationMw": 2172
-      },
-      {
-        "hour": "17:00",
-        "frequencyHz": 60,
-        "generationMw": 2179.2
-      },
-      {
-        "hour": "17:05",
-        "frequencyHz": 60,
-        "generationMw": 2187.3
-      },
-      {
-        "hour": "17:10",
-        "frequencyHz": 60,
-        "generationMw": 2194.6
-      },
-      {
-        "hour": "17:15",
-        "frequencyHz": 60,
-        "generationMw": 2198.4
-      },
-      {
-        "hour": "17:20",
-        "frequencyHz": 60,
-        "generationMw": 2207.4
-      },
-      {
-        "hour": "17:25",
-        "frequencyHz": 60,
-        "generationMw": 2216.1
-      },
-      {
-        "hour": "17:30",
-        "frequencyHz": 60,
-        "generationMw": 2225.1
-      },
-      {
-        "hour": "17:35",
-        "frequencyHz": 60.1,
-        "generationMw": 2235.6
-      },
-      {
-        "hour": "17:40",
-        "frequencyHz": 60,
-        "generationMw": 2244.1
-      },
-      {
-        "hour": "17:45",
-        "frequencyHz": 59.9,
-        "generationMw": 2251
-      },
-      {
-        "hour": "17:50",
-        "frequencyHz": 59.9,
-        "generationMw": 2259.4
-      },
-      {
-        "hour": "17:55",
-        "frequencyHz": 60,
-        "generationMw": 2273.7
-      },
-      {
-        "hour": "18:00",
-        "frequencyHz": 59.9,
-        "generationMw": 2283.8
-      },
-      {
-        "hour": "18:05",
-        "frequencyHz": 60,
-        "generationMw": 2291.7
-      },
-      {
-        "hour": "18:10",
-        "frequencyHz": 60,
-        "generationMw": 2293.8
-      },
-      {
-        "hour": "18:15",
-        "frequencyHz": 60.1,
-        "generationMw": 2294.8
-      },
-      {
-        "hour": "18:20",
-        "frequencyHz": 60,
-        "generationMw": 2285.3
-      },
-      {
-        "hour": "18:25",
-        "frequencyHz": 60.1,
-        "generationMw": 2280.5
-      },
-      {
-        "hour": "18:30",
-        "frequencyHz": 60,
-        "generationMw": 2280.3
-      },
-      {
-        "hour": "18:35",
-        "frequencyHz": 60.1,
-        "generationMw": 2291
-      },
-      {
-        "hour": "18:40",
-        "frequencyHz": 60.1,
-        "generationMw": 2299.5
-      },
-      {
-        "hour": "18:45",
-        "frequencyHz": 60.1,
-        "generationMw": 2296.2
-      },
-      {
-        "hour": "18:50",
-        "frequencyHz": 60,
-        "generationMw": 2298.3
-      },
-      {
-        "hour": "18:55",
-        "frequencyHz": 60,
-        "generationMw": 2299
-      },
-      {
-        "hour": "19:00",
-        "frequencyHz": 59.8,
-        "generationMw": 2289.8
-      },
-      {
-        "hour": "19:05",
-        "frequencyHz": 60,
-        "generationMw": 2305.3
-      },
-      {
-        "hour": "19:10",
-        "frequencyHz": 60.1,
-        "generationMw": 2323.4
-      },
-      {
-        "hour": "19:15",
-        "frequencyHz": 60.1,
-        "generationMw": 2326.6
-      },
-      {
-        "hour": "19:20",
-        "frequencyHz": 60.1,
-        "generationMw": 2328.6
-      },
-      {
-        "hour": "19:25",
-        "frequencyHz": 60.1,
-        "generationMw": 2328.3
-      },
-      {
-        "hour": "19:30",
-        "frequencyHz": 60,
-        "generationMw": 2323.1
-      },
-      {
-        "hour": "19:35",
-        "frequencyHz": 60,
-        "generationMw": 2320.1
-      },
-      {
-        "hour": "19:40",
-        "frequencyHz": 60,
-        "generationMw": 2315.6
-      },
-      {
-        "hour": "19:45",
-        "frequencyHz": 60.1,
-        "generationMw": 2328.8
-      },
-      {
-        "hour": "19:50",
-        "frequencyHz": 59.9,
-        "generationMw": 2318.8
-      },
-      {
-        "hour": "19:55",
-        "frequencyHz": 59.9,
-        "generationMw": 2316.4
-      },
-      {
-        "hour": "20:00",
-        "frequencyHz": 59.9,
-        "generationMw": 2317
-      },
-      {
-        "hour": "20:05",
-        "frequencyHz": 59.9,
-        "generationMw": 2312.8
-      },
-      {
-        "hour": "20:10",
-        "frequencyHz": 59.9,
-        "generationMw": 2318.2
-      },
-      {
-        "hour": "20:15",
-        "frequencyHz": 60,
-        "generationMw": 2317.3
-      },
-      {
-        "hour": "20:20",
+        "hour": "20:33",
         "frequencyHz": 60,
-        "generationMw": 2313.6
+        "generationMw": 2313.3
       },
       {
-        "hour": "20:25",
+        "hour": "20:38",
         "frequencyHz": 60,
-        "generationMw": 2314.2
+        "generationMw": 2313.8
       },
       {
-        "hour": "20:30",
+        "hour": "20:43",
         "frequencyHz": 60,
-        "generationMw": 2315.6
+        "generationMw": 2309
       },
       {
-        "hour": "20:35",
+        "hour": "20:48",
         "frequencyHz": 60,
-        "generationMw": 2315.5
+        "generationMw": 2313.3
       },
       {
-        "hour": "20:40",
+        "hour": "20:53",
         "frequencyHz": 60,
         "generationMw": 2312.9
       },
       {
-        "hour": "20:45",
+        "hour": "20:58",
         "frequencyHz": 60,
-        "generationMw": 2316.3
+        "generationMw": 2309.3
       },
       {
-        "hour": "20:50",
-        "frequencyHz": 60,
-        "generationMw": 2315.2
-      },
-      {
-        "hour": "20:55",
-        "frequencyHz": 60,
-        "generationMw": 2311.1
-      },
-      {
-        "hour": "21:00",
-        "frequencyHz": 60,
-        "generationMw": 2308
-      },
-      {
-        "hour": "21:05",
+        "hour": "21:03",
         "frequencyHz": 60.1,
-        "generationMw": 2304.4
+        "generationMw": 2305.8
       },
       {
-        "hour": "21:10",
+        "hour": "21:08",
         "frequencyHz": 60.1,
-        "generationMw": 2304.4
+        "generationMw": 2308.5
       },
       {
-        "hour": "21:15",
+        "hour": "21:13",
+        "frequencyHz": 60.1,
+        "generationMw": 2313.5
+      },
+      {
+        "hour": "21:18",
         "frequencyHz": 60.2,
-        "generationMw": 2313.7
+        "generationMw": 2319.4
       },
       {
-        "hour": "21:20",
+        "hour": "21:23",
         "frequencyHz": 60.2,
-        "generationMw": 2316.8
+        "generationMw": 2310
       },
       {
-        "hour": "21:25",
+        "hour": "21:28",
         "frequencyHz": 60.2,
-        "generationMw": 2301.3
-      },
-      {
-        "hour": "21:30",
-        "frequencyHz": 59.9,
-        "generationMw": 2285.5
-      },
-      {
-        "hour": "21:35",
-        "frequencyHz": 60,
-        "generationMw": 2291.8
-      },
-      {
-        "hour": "21:40",
-        "frequencyHz": 60,
-        "generationMw": 2288.9
-      },
-      {
-        "hour": "21:45",
-        "frequencyHz": 60,
-        "generationMw": 2282.7
-      },
-      {
-        "hour": "21:50",
-        "frequencyHz": 60.1,
-        "generationMw": 2280.7
-      },
-      {
-        "hour": "21:55",
-        "frequencyHz": 60.1,
-        "generationMw": 2280.5
-      },
-      {
-        "hour": "22:00",
-        "frequencyHz": 60.1,
-        "generationMw": 2282.1
-      },
-      {
-        "hour": "22:05",
-        "frequencyHz": 60.1,
-        "generationMw": 2282.2
-      },
-      {
-        "hour": "22:10",
-        "frequencyHz": 60.1,
-        "generationMw": 2287.6
-      },
-      {
-        "hour": "22:15",
-        "frequencyHz": 60,
-        "generationMw": 2294.9
-      },
-      {
-        "hour": "22:20",
-        "frequencyHz": 59.9,
-        "generationMw": 2301.6
-      },
-      {
-        "hour": "22:25",
-        "frequencyHz": 59.9,
-        "generationMw": 2304.4
-      },
-      {
-        "hour": "22:30",
-        "frequencyHz": 60,
-        "generationMw": 2300
-      },
-      {
-        "hour": "22:35",
-        "frequencyHz": 60,
         "generationMw": 2295.7
       },
       {
-        "hour": "22:40",
-        "frequencyHz": 60,
-        "generationMw": 2290.5
-      },
-      {
-        "hour": "22:45",
-        "frequencyHz": 60,
-        "generationMw": 2283.3
-      },
-      {
-        "hour": "22:50",
-        "frequencyHz": 60,
-        "generationMw": 2277.9
-      },
-      {
-        "hour": "22:55",
-        "frequencyHz": 60.1,
-        "generationMw": 2271.3
-      },
-      {
-        "hour": "23:00",
-        "frequencyHz": 60.1,
-        "generationMw": 2263.8
-      },
-      {
-        "hour": "23:05",
-        "frequencyHz": 60.2,
-        "generationMw": 2258.2
-      },
-      {
-        "hour": "23:10",
-        "frequencyHz": 60.1,
-        "generationMw": 2248
-      },
-      {
-        "hour": "23:15",
-        "frequencyHz": 60.1,
-        "generationMw": 2235.7
-      },
-      {
-        "hour": "23:20",
-        "frequencyHz": 60.1,
-        "generationMw": 2229.3
-      },
-      {
-        "hour": "23:25",
-        "frequencyHz": 60.2,
-        "generationMw": 2223.3
-      },
-      {
-        "hour": "23:30",
-        "frequencyHz": 60.2,
-        "generationMw": 2215.5
-      },
-      {
-        "hour": "23:35",
-        "frequencyHz": 60.2,
-        "generationMw": 2207.6
-      },
-      {
-        "hour": "23:40",
-        "frequencyHz": 60.2,
-        "generationMw": 2199.3
-      },
-      {
-        "hour": "23:45",
-        "frequencyHz": 60.2,
-        "generationMw": 2192.6
-      },
-      {
-        "hour": "23:50",
-        "frequencyHz": 60,
-        "generationMw": 2170
-      },
-      {
-        "hour": "23:55",
-        "frequencyHz": 60,
-        "generationMw": 2164.3
-      },
-      {
-        "hour": "00:00",
+        "hour": "21:33",
         "frequencyHz": 59.9,
-        "generationMw": 2156.6
+        "generationMw": 2288
       },
       {
-        "hour": "00:05",
+        "hour": "21:38",
+        "frequencyHz": 60,
+        "generationMw": 2287.8
+      },
+      {
+        "hour": "21:43",
+        "frequencyHz": 60,
+        "generationMw": 2285.8
+      },
+      {
+        "hour": "21:48",
+        "frequencyHz": 60,
+        "generationMw": 2281
+      },
+      {
+        "hour": "21:53",
+        "frequencyHz": 60,
+        "generationMw": 2278.4
+      },
+      {
+        "hour": "21:58",
+        "frequencyHz": 60.1,
+        "generationMw": 2278.8
+      },
+      {
+        "hour": "22:03",
+        "frequencyHz": 60.1,
+        "generationMw": 2279.5
+      },
+      {
+        "hour": "22:08",
+        "frequencyHz": 60.1,
+        "generationMw": 2285
+      },
+      {
+        "hour": "22:13",
+        "frequencyHz": 60,
+        "generationMw": 2289.7
+      },
+      {
+        "hour": "22:18",
+        "frequencyHz": 60,
+        "generationMw": 2292.5
+      },
+      {
+        "hour": "22:23",
+        "frequencyHz": 59.8,
+        "generationMw": 2306.9
+      },
+      {
+        "hour": "22:28",
         "frequencyHz": 59.9,
-        "generationMw": 2149.6
+        "generationMw": 2301.2
       },
       {
-        "hour": "00:10",
-        "frequencyHz": 60,
-        "generationMw": 2145.1
-      },
-      {
-        "hour": "00:15",
-        "frequencyHz": 60,
-        "generationMw": 2138.6
-      },
-      {
-        "hour": "00:20",
-        "frequencyHz": 60,
-        "generationMw": 2133.4
-      },
-      {
-        "hour": "00:25",
-        "frequencyHz": 60,
-        "generationMw": 2124.1
-      },
-      {
-        "hour": "00:30",
-        "frequencyHz": 60,
-        "generationMw": 2118
-      },
-      {
-        "hour": "00:35",
+        "hour": "22:33",
         "frequencyHz": 59.9,
-        "generationMw": 2111.4
+        "generationMw": 2298.3
       },
       {
-        "hour": "00:40",
+        "hour": "22:38",
+        "frequencyHz": 59.9,
+        "generationMw": 2294.1
+      },
+      {
+        "hour": "22:43",
         "frequencyHz": 60,
-        "generationMw": 2102.1
+        "generationMw": 2288.8
       },
       {
-        "hour": "00:45",
+        "hour": "22:48",
+        "frequencyHz": 60.1,
+        "generationMw": 2280.2
+      },
+      {
+        "hour": "22:53",
         "frequencyHz": 60,
-        "generationMw": 2093.6
+        "generationMw": 2275.4
       },
       {
-        "hour": "00:50",
+        "hour": "22:58",
+        "frequencyHz": 60.1,
+        "generationMw": 2268
+      },
+      {
+        "hour": "23:03",
+        "frequencyHz": 60.1,
+        "generationMw": 2260.2
+      },
+      {
+        "hour": "23:08",
+        "frequencyHz": 60.1,
+        "generationMw": 2249.8
+      },
+      {
+        "hour": "23:13",
+        "frequencyHz": 60.1,
+        "generationMw": 2242.2
+      },
+      {
+        "hour": "23:18",
+        "frequencyHz": 60.1,
+        "generationMw": 2232.5
+      },
+      {
+        "hour": "23:23",
+        "frequencyHz": 60.2,
+        "generationMw": 2231
+      },
+      {
+        "hour": "23:28",
+        "frequencyHz": 60.2,
+        "generationMw": 2216.8
+      },
+      {
+        "hour": "23:33",
+        "frequencyHz": 60.2,
+        "generationMw": 2207.2
+      },
+      {
+        "hour": "23:38",
+        "frequencyHz": 60.2,
+        "generationMw": 2202.8
+      },
+      {
+        "hour": "23:43",
+        "frequencyHz": 60.2,
+        "generationMw": 2197
+      },
+      {
+        "hour": "23:48",
+        "frequencyHz": 60.1,
+        "generationMw": 2180.4
+      },
+      {
+        "hour": "23:53",
         "frequencyHz": 60,
-        "generationMw": 2088.6
+        "generationMw": 2167.1
       },
       {
-        "hour": "00:55",
+        "hour": "23:58",
         "frequencyHz": 60,
-        "generationMw": 2082.9
+        "generationMw": 2160.1
       },
       {
-        "hour": "01:00",
+        "hour": "00:03",
+        "frequencyHz": 60.1,
+        "generationMw": 2154.9
+      },
+      {
+        "hour": "00:08",
         "frequencyHz": 60,
-        "generationMw": 2074.8
+        "generationMw": 2146.6
       },
       {
-        "hour": "01:05",
+        "hour": "00:13",
         "frequencyHz": 60,
-        "generationMw": 2070.7
+        "generationMw": 2138.5
       },
       {
-        "hour": "01:10",
+        "hour": "00:18",
+        "frequencyHz": 59.9,
+        "generationMw": 2137.1
+      },
+      {
+        "hour": "00:23",
         "frequencyHz": 60,
-        "generationMw": 2062.3
+        "generationMw": 2126.2
       },
       {
-        "hour": "01:15",
+        "hour": "00:28",
+        "frequencyHz": 60,
+        "generationMw": 2118.6
+      },
+      {
+        "hour": "00:33",
+        "frequencyHz": 60,
+        "generationMw": 2114.2
+      },
+      {
+        "hour": "00:38",
+        "frequencyHz": 60,
+        "generationMw": 2110.4
+      },
+      {
+        "hour": "00:43",
+        "frequencyHz": 60,
+        "generationMw": 2099.8
+      },
+      {
+        "hour": "00:48",
+        "frequencyHz": 60,
+        "generationMw": 2093.5
+      },
+      {
+        "hour": "00:53",
+        "frequencyHz": 60,
+        "generationMw": 2086.3
+      },
+      {
+        "hour": "00:58",
+        "frequencyHz": 60,
+        "generationMw": 2083.8
+      },
+      {
+        "hour": "01:03",
+        "frequencyHz": 60,
+        "generationMw": 2075.4
+      },
+      {
+        "hour": "01:08",
+        "frequencyHz": 60,
+        "generationMw": 2066.4
+      },
+      {
+        "hour": "01:13",
         "frequencyHz": 60,
         "generationMw": 2060.7
       },
       {
-        "hour": "01:20",
+        "hour": "01:18",
         "frequencyHz": 60,
-        "generationMw": 2048.8
+        "generationMw": 2052.2
       },
       {
-        "hour": "01:25",
+        "hour": "01:23",
         "frequencyHz": 60,
-        "generationMw": 2046.8
+        "generationMw": 2047.8
       },
       {
-        "hour": "01:30",
+        "hour": "01:28",
+        "frequencyHz": 60,
+        "generationMw": 2046.1
+      },
+      {
+        "hour": "01:33",
+        "frequencyHz": 60.1,
+        "generationMw": 2038.8
+      },
+      {
+        "hour": "01:38",
+        "frequencyHz": 60.1,
+        "generationMw": 2031.9
+      },
+      {
+        "hour": "01:43",
+        "frequencyHz": 60,
+        "generationMw": 2026.6
+      },
+      {
+        "hour": "01:48",
+        "frequencyHz": 60,
+        "generationMw": 2022.3
+      },
+      {
+        "hour": "01:53",
+        "frequencyHz": 60,
+        "generationMw": 2021.9
+      },
+      {
+        "hour": "01:58",
+        "frequencyHz": 60,
+        "generationMw": 2014.1
+      },
+      {
+        "hour": "02:03",
+        "frequencyHz": 60,
+        "generationMw": 2007.3
+      },
+      {
+        "hour": "02:08",
+        "frequencyHz": 60,
+        "generationMw": 2004.4
+      },
+      {
+        "hour": "02:13",
+        "frequencyHz": 60,
+        "generationMw": 1998.2
+      },
+      {
+        "hour": "02:18",
+        "frequencyHz": 60,
+        "generationMw": 1994.2
+      },
+      {
+        "hour": "02:23",
+        "frequencyHz": 60,
+        "generationMw": 1990.5
+      },
+      {
+        "hour": "02:28",
+        "frequencyHz": 60,
+        "generationMw": 1984.8
+      },
+      {
+        "hour": "02:33",
+        "frequencyHz": 60,
+        "generationMw": 1980.7
+      },
+      {
+        "hour": "02:38",
+        "frequencyHz": 60,
+        "generationMw": 1976.2
+      },
+      {
+        "hour": "02:43",
+        "frequencyHz": 60,
+        "generationMw": 1972.2
+      },
+      {
+        "hour": "02:48",
+        "frequencyHz": 60,
+        "generationMw": 1968.9
+      },
+      {
+        "hour": "02:53",
+        "frequencyHz": 60,
+        "generationMw": 1968
+      },
+      {
+        "hour": "02:58",
+        "frequencyHz": 60,
+        "generationMw": 1962.4
+      },
+      {
+        "hour": "03:03",
+        "frequencyHz": 60,
+        "generationMw": 1959.2
+      },
+      {
+        "hour": "03:08",
+        "frequencyHz": 60,
+        "generationMw": 1957.8
+      },
+      {
+        "hour": "03:13",
+        "frequencyHz": 60,
+        "generationMw": 1952.5
+      },
+      {
+        "hour": "03:18",
+        "frequencyHz": 60,
+        "generationMw": 1953.4
+      },
+      {
+        "hour": "03:23",
+        "frequencyHz": 60,
+        "generationMw": 1952.8
+      },
+      {
+        "hour": "03:28",
+        "frequencyHz": 60,
+        "generationMw": 1948.6
+      },
+      {
+        "hour": "03:33",
+        "frequencyHz": 60,
+        "generationMw": 1944.9
+      },
+      {
+        "hour": "03:38",
+        "frequencyHz": 60,
+        "generationMw": 1942.8
+      },
+      {
+        "hour": "03:43",
+        "frequencyHz": 60,
+        "generationMw": 1942.9
+      },
+      {
+        "hour": "03:48",
+        "frequencyHz": 60,
+        "generationMw": 1940.7
+      },
+      {
+        "hour": "03:53",
+        "frequencyHz": 60,
+        "generationMw": 1941.8
+      },
+      {
+        "hour": "03:58",
+        "frequencyHz": 60,
+        "generationMw": 1941.4
+      },
+      {
+        "hour": "04:03",
+        "frequencyHz": 60,
+        "generationMw": 1947.9
+      },
+      {
+        "hour": "04:08",
+        "frequencyHz": 60,
+        "generationMw": 1949.7
+      },
+      {
+        "hour": "04:13",
+        "frequencyHz": 60,
+        "generationMw": 1953.4
+      },
+      {
+        "hour": "04:18",
+        "frequencyHz": 60,
+        "generationMw": 1953.5
+      },
+      {
+        "hour": "04:23",
+        "frequencyHz": 60,
+        "generationMw": 1954.8
+      },
+      {
+        "hour": "04:28",
+        "frequencyHz": 60,
+        "generationMw": 1952.8
+      },
+      {
+        "hour": "04:33",
+        "frequencyHz": 60,
+        "generationMw": 1954.3
+      },
+      {
+        "hour": "04:38",
+        "frequencyHz": 60,
+        "generationMw": 1959.2
+      },
+      {
+        "hour": "04:43",
+        "frequencyHz": 60,
+        "generationMw": 1960.7
+      },
+      {
+        "hour": "04:48",
+        "frequencyHz": 60,
+        "generationMw": 1962.4
+      },
+      {
+        "hour": "04:53",
+        "frequencyHz": 60,
+        "generationMw": 1967.4
+      },
+      {
+        "hour": "04:58",
+        "frequencyHz": 60,
+        "generationMw": 1969.3
+      },
+      {
+        "hour": "05:03",
+        "frequencyHz": 60,
+        "generationMw": 1979.7
+      },
+      {
+        "hour": "05:08",
+        "frequencyHz": 60,
+        "generationMw": 2000.2
+      },
+      {
+        "hour": "05:13",
+        "frequencyHz": 60,
+        "generationMw": 2010.9
+      },
+      {
+        "hour": "05:18",
+        "frequencyHz": 60,
+        "generationMw": 2016.6
+      },
+      {
+        "hour": "05:23",
+        "frequencyHz": 60,
+        "generationMw": 2029.1
+      },
+      {
+        "hour": "05:28",
+        "frequencyHz": 60,
+        "generationMw": 2030.3
+      },
+      {
+        "hour": "05:33",
+        "frequencyHz": 60,
+        "generationMw": 2035.4
+      },
+      {
+        "hour": "05:38",
+        "frequencyHz": 60,
+        "generationMw": 2043
+      },
+      {
+        "hour": "05:43",
+        "frequencyHz": 60,
+        "generationMw": 2047.1
+      },
+      {
+        "hour": "05:48",
+        "frequencyHz": 60,
+        "generationMw": 2049.5
+      },
+      {
+        "hour": "05:53",
+        "frequencyHz": 60,
+        "generationMw": 2062
+      },
+      {
+        "hour": "05:58",
+        "frequencyHz": 60,
+        "generationMw": 2067.9
+      },
+      {
+        "hour": "06:03",
+        "frequencyHz": 60,
+        "generationMw": 2082.5
+      },
+      {
+        "hour": "06:08",
+        "frequencyHz": 60.1,
+        "generationMw": 2108.5
+      },
+      {
+        "hour": "06:13",
+        "frequencyHz": 60,
+        "generationMw": 2120.3
+      },
+      {
+        "hour": "06:18",
+        "frequencyHz": 60,
+        "generationMw": 2127.1
+      },
+      {
+        "hour": "06:23",
+        "frequencyHz": 60,
+        "generationMw": 2134.4
+      },
+      {
+        "hour": "06:28",
+        "frequencyHz": 60,
+        "generationMw": 2132.5
+      },
+      {
+        "hour": "06:33",
+        "frequencyHz": 60,
+        "generationMw": 2132.6
+      },
+      {
+        "hour": "06:38",
+        "frequencyHz": 60,
+        "generationMw": 2134.6
+      },
+      {
+        "hour": "06:43",
         "frequencyHz": 59.9,
-        "generationMw": 2049.9
+        "generationMw": 2123.5
       },
       {
-        "hour": "01:35",
+        "hour": "06:48",
         "frequencyHz": 60,
-        "generationMw": 2035.9
+        "generationMw": 2119.4
       },
       {
-        "hour": "01:40",
+        "hour": "06:53",
         "frequencyHz": 60,
-        "generationMw": 2028.2
+        "generationMw": 2116.6
       },
       {
-        "hour": "01:45",
+        "hour": "06:58",
         "frequencyHz": 60,
-        "generationMw": 2019.9
+        "generationMw": 2115.7
       },
       {
-        "hour": "01:50",
+        "hour": "07:03",
+        "frequencyHz": 60,
+        "generationMw": 2111.9
+      },
+      {
+        "hour": "07:08",
+        "frequencyHz": 60,
+        "generationMw": 2113.7
+      },
+      {
+        "hour": "07:13",
+        "frequencyHz": 60,
+        "generationMw": 2114.9
+      },
+      {
+        "hour": "07:18",
+        "frequencyHz": 60,
+        "generationMw": 2115.9
+      },
+      {
+        "hour": "07:23",
+        "frequencyHz": 60,
+        "generationMw": 2110.5
+      },
+      {
+        "hour": "07:28",
+        "frequencyHz": 60,
+        "generationMw": 2107.3
+      },
+      {
+        "hour": "07:33",
+        "frequencyHz": 60,
+        "generationMw": 2111.9
+      },
+      {
+        "hour": "07:38",
+        "frequencyHz": 60,
+        "generationMw": 2113.3
+      },
+      {
+        "hour": "07:43",
+        "frequencyHz": 60,
+        "generationMw": 2115.9
+      },
+      {
+        "hour": "07:48",
+        "frequencyHz": 60,
+        "generationMw": 2112.8
+      },
+      {
+        "hour": "07:53",
+        "frequencyHz": 60,
+        "generationMw": 2110
+      },
+      {
+        "hour": "07:58",
+        "frequencyHz": 60,
+        "generationMw": 2116.2
+      },
+      {
+        "hour": "08:03",
+        "frequencyHz": 59.9,
+        "generationMw": 2132.2
+      },
+      {
+        "hour": "08:08",
+        "frequencyHz": 60,
+        "generationMw": 2128.7
+      },
+      {
+        "hour": "08:13",
+        "frequencyHz": 60,
+        "generationMw": 2129.3
+      },
+      {
+        "hour": "08:18",
+        "frequencyHz": 60,
+        "generationMw": 2130.9
+      },
+      {
+        "hour": "08:23",
+        "frequencyHz": 59.9,
+        "generationMw": 2119.3
+      },
+      {
+        "hour": "08:28",
+        "frequencyHz": 60,
+        "generationMw": 2112.7
+      },
+      {
+        "hour": "08:33",
+        "frequencyHz": 60,
+        "generationMw": 2101.6
+      },
+      {
+        "hour": "08:38",
+        "frequencyHz": 60,
+        "generationMw": 2100.4
+      },
+      {
+        "hour": "08:43",
+        "frequencyHz": 60,
+        "generationMw": 2090.6
+      },
+      {
+        "hour": "08:48",
+        "frequencyHz": 59.8,
+        "generationMw": 2073
+      },
+      {
+        "hour": "08:53",
+        "frequencyHz": 60,
+        "generationMw": 2083.7
+      },
+      {
+        "hour": "08:58",
+        "frequencyHz": 60,
+        "generationMw": 2078.5
+      },
+      {
+        "hour": "09:03",
+        "frequencyHz": 60,
+        "generationMw": 2079.4
+      },
+      {
+        "hour": "09:08",
+        "frequencyHz": 60,
+        "generationMw": 2060.4
+      },
+      {
+        "hour": "09:13",
+        "frequencyHz": 59.9,
+        "generationMw": 2051.1
+      },
+      {
+        "hour": "09:18",
+        "frequencyHz": 60,
+        "generationMw": 2031
+      },
+      {
+        "hour": "09:23",
         "frequencyHz": 60,
         "generationMw": 2023.4
+      },
+      {
+        "hour": "09:28",
+        "frequencyHz": 60,
+        "generationMw": 2007.6
+      },
+      {
+        "hour": "09:33",
+        "frequencyHz": 59.9,
+        "generationMw": 1989.6
+      },
+      {
+        "hour": "09:38",
+        "frequencyHz": 60,
+        "generationMw": 1983.8
+      },
+      {
+        "hour": "09:43",
+        "frequencyHz": 59.9,
+        "generationMw": 1980.6
+      },
+      {
+        "hour": "09:48",
+        "frequencyHz": 59.9,
+        "generationMw": 1973.4
+      },
+      {
+        "hour": "09:53",
+        "frequencyHz": 59.9,
+        "generationMw": 1976.8
+      },
+      {
+        "hour": "09:58",
+        "frequencyHz": 60,
+        "generationMw": 1971.8
+      },
+      {
+        "hour": "10:03",
+        "frequencyHz": 60.2,
+        "generationMw": 1988.7
+      },
+      {
+        "hour": "10:08",
+        "frequencyHz": 60.1,
+        "generationMw": 1979.4
+      },
+      {
+        "hour": "10:13",
+        "frequencyHz": 59.9,
+        "generationMw": 1970.9
+      },
+      {
+        "hour": "10:18",
+        "frequencyHz": 60,
+        "generationMw": 1953.2
+      },
+      {
+        "hour": "10:23",
+        "frequencyHz": 60,
+        "generationMw": 1933.9
+      },
+      {
+        "hour": "10:28",
+        "frequencyHz": 60,
+        "generationMw": 1923.9
+      },
+      {
+        "hour": "10:33",
+        "frequencyHz": 60,
+        "generationMw": 1926.9
+      },
+      {
+        "hour": "10:38",
+        "frequencyHz": 60.1,
+        "generationMw": 1945.6
+      },
+      {
+        "hour": "10:43",
+        "frequencyHz": 60,
+        "generationMw": 1948.7
+      },
+      {
+        "hour": "10:48",
+        "frequencyHz": 60,
+        "generationMw": 1935.6
+      },
+      {
+        "hour": "10:53",
+        "frequencyHz": 60,
+        "generationMw": 1917.9
+      },
+      {
+        "hour": "10:58",
+        "frequencyHz": 60,
+        "generationMw": 1915.6
+      },
+      {
+        "hour": "11:03",
+        "frequencyHz": 59.9,
+        "generationMw": 1903.7
+      },
+      {
+        "hour": "11:08",
+        "frequencyHz": 60,
+        "generationMw": 1896
+      },
+      {
+        "hour": "11:13",
+        "frequencyHz": 60,
+        "generationMw": 1872.4
+      },
+      {
+        "hour": "11:18",
+        "frequencyHz": 60,
+        "generationMw": 1871.5
+      },
+      {
+        "hour": "11:23",
+        "frequencyHz": 60,
+        "generationMw": 1860
+      },
+      {
+        "hour": "11:28",
+        "frequencyHz": 60,
+        "generationMw": 1869.4
+      },
+      {
+        "hour": "11:33",
+        "frequencyHz": 60,
+        "generationMw": 1872.4
+      },
+      {
+        "hour": "11:38",
+        "frequencyHz": 60,
+        "generationMw": 1856.5
+      },
+      {
+        "hour": "11:43",
+        "frequencyHz": 60,
+        "generationMw": 1864.5
+      },
+      {
+        "hour": "11:48",
+        "frequencyHz": 60.1,
+        "generationMw": 1877.1
+      },
+      {
+        "hour": "11:53",
+        "frequencyHz": 59.9,
+        "generationMw": 1867.4
+      },
+      {
+        "hour": "11:58",
+        "frequencyHz": 60.1,
+        "generationMw": 1880.1
+      },
+      {
+        "hour": "12:03",
+        "frequencyHz": 60.1,
+        "generationMw": 1883.4
+      },
+      {
+        "hour": "12:08",
+        "frequencyHz": 60.1,
+        "generationMw": 1864.7
+      },
+      {
+        "hour": "12:13",
+        "frequencyHz": 60,
+        "generationMw": 1872.6
+      },
+      {
+        "hour": "12:18",
+        "frequencyHz": 60,
+        "generationMw": 1886.4
+      },
+      {
+        "hour": "12:23",
+        "frequencyHz": 60,
+        "generationMw": 1890.3
+      },
+      {
+        "hour": "12:28",
+        "frequencyHz": 60,
+        "generationMw": 1867
+      },
+      {
+        "hour": "12:33",
+        "frequencyHz": 60,
+        "generationMw": 1880.9
+      },
+      {
+        "hour": "12:38",
+        "frequencyHz": 60,
+        "generationMw": 1909.8
+      },
+      {
+        "hour": "12:43",
+        "frequencyHz": 60,
+        "generationMw": 1887
+      },
+      {
+        "hour": "12:48",
+        "frequencyHz": 59.8,
+        "generationMw": 1869.6
+      },
+      {
+        "hour": "12:53",
+        "frequencyHz": 60,
+        "generationMw": 1874.2
+      },
+      {
+        "hour": "12:58",
+        "frequencyHz": 60,
+        "generationMw": 1885.8
+      },
+      {
+        "hour": "13:03",
+        "frequencyHz": 60,
+        "generationMw": 1880.2
+      },
+      {
+        "hour": "13:08",
+        "frequencyHz": 59.9,
+        "generationMw": 1893.2
+      },
+      {
+        "hour": "13:13",
+        "frequencyHz": 60,
+        "generationMw": 1905.7
+      },
+      {
+        "hour": "13:18",
+        "frequencyHz": 59.9,
+        "generationMw": 1917.8
+      },
+      {
+        "hour": "13:23",
+        "frequencyHz": 60,
+        "generationMw": 1937.6
+      },
+      {
+        "hour": "13:28",
+        "frequencyHz": 60,
+        "generationMw": 1936.9
+      },
+      {
+        "hour": "13:33",
+        "frequencyHz": 60.1,
+        "generationMw": 1938.3
+      },
+      {
+        "hour": "13:38",
+        "frequencyHz": 60.1,
+        "generationMw": 1934.8
+      },
+      {
+        "hour": "13:43",
+        "frequencyHz": 60.1,
+        "generationMw": 1944.5
+      },
+      {
+        "hour": "13:48",
+        "frequencyHz": 60,
+        "generationMw": 1953.3
+      },
+      {
+        "hour": "13:53",
+        "frequencyHz": 59.9,
+        "generationMw": 1965.7
+      },
+      {
+        "hour": "13:58",
+        "frequencyHz": 59.9,
+        "generationMw": 1963.1
+      },
+      {
+        "hour": "14:03",
+        "frequencyHz": 60.1,
+        "generationMw": 1980.3
+      },
+      {
+        "hour": "14:08",
+        "frequencyHz": 60,
+        "generationMw": 1973.8
+      },
+      {
+        "hour": "14:13",
+        "frequencyHz": 60,
+        "generationMw": 1973.9
+      },
+      {
+        "hour": "14:18",
+        "frequencyHz": 59.9,
+        "generationMw": 1975.8
+      },
+      {
+        "hour": "14:23",
+        "frequencyHz": 60,
+        "generationMw": 1991.4
+      },
+      {
+        "hour": "14:28",
+        "frequencyHz": 60,
+        "generationMw": 1991.1
+      },
+      {
+        "hour": "14:33",
+        "frequencyHz": 60,
+        "generationMw": 1987.5
+      },
+      {
+        "hour": "14:38",
+        "frequencyHz": 60,
+        "generationMw": 2007.1
+      },
+      {
+        "hour": "14:43",
+        "frequencyHz": 60,
+        "generationMw": 2023
+      },
+      {
+        "hour": "14:48",
+        "frequencyHz": 60.1,
+        "generationMw": 2037.1
+      },
+      {
+        "hour": "14:53",
+        "frequencyHz": 60.1,
+        "generationMw": 2034.5
+      },
+      {
+        "hour": "14:58",
+        "frequencyHz": 60,
+        "generationMw": 2043.7
+      },
+      {
+        "hour": "15:03",
+        "frequencyHz": 60,
+        "generationMw": 2059.9
+      },
+      {
+        "hour": "15:08",
+        "frequencyHz": 59.9,
+        "generationMw": 2072.2
+      },
+      {
+        "hour": "15:13",
+        "frequencyHz": 59.9,
+        "generationMw": 2089.8
+      },
+      {
+        "hour": "15:18",
+        "frequencyHz": 59.9,
+        "generationMw": 2098.2
+      },
+      {
+        "hour": "15:23",
+        "frequencyHz": 60,
+        "generationMw": 2120
+      },
+      {
+        "hour": "15:28",
+        "frequencyHz": 60,
+        "generationMw": 2140.8
+      },
+      {
+        "hour": "15:33",
+        "frequencyHz": 60.1,
+        "generationMw": 2164.2
+      },
+      {
+        "hour": "15:38",
+        "frequencyHz": 60,
+        "generationMw": 2185.8
+      },
+      {
+        "hour": "15:43",
+        "frequencyHz": 60,
+        "generationMw": 2202.8
+      },
+      {
+        "hour": "15:48",
+        "frequencyHz": 60,
+        "generationMw": 2217.3
+      },
+      {
+        "hour": "15:53",
+        "frequencyHz": 60,
+        "generationMw": 2230
+      },
+      {
+        "hour": "15:58",
+        "frequencyHz": 60,
+        "generationMw": 2246.8
+      },
+      {
+        "hour": "16:03",
+        "frequencyHz": 60,
+        "generationMw": 2259.8
+      },
+      {
+        "hour": "16:08",
+        "frequencyHz": 59.9,
+        "generationMw": 2272.2
+      },
+      {
+        "hour": "16:13",
+        "frequencyHz": 60,
+        "generationMw": 2296.1
+      },
+      {
+        "hour": "16:18",
+        "frequencyHz": 60.1,
+        "generationMw": 2318.6
+      },
+      {
+        "hour": "16:23",
+        "frequencyHz": 60,
+        "generationMw": 2332.4
+      },
+      {
+        "hour": "16:28",
+        "frequencyHz": 59.9,
+        "generationMw": 2346.4
+      },
+      {
+        "hour": "16:33",
+        "frequencyHz": 59.9,
+        "generationMw": 2353.5
+      },
+      {
+        "hour": "16:38",
+        "frequencyHz": 59.8,
+        "generationMw": 2362.3
+      },
+      {
+        "hour": "16:43",
+        "frequencyHz": 60,
+        "generationMw": 2383.9
+      },
+      {
+        "hour": "16:48",
+        "frequencyHz": 60.2,
+        "generationMw": 2410.3
+      },
+      {
+        "hour": "16:53",
+        "frequencyHz": 60.1,
+        "generationMw": 2404
+      },
+      {
+        "hour": "16:58",
+        "frequencyHz": 60,
+        "generationMw": 2409.1
+      },
+      {
+        "hour": "17:03",
+        "frequencyHz": 60.2,
+        "generationMw": 2420.1
+      },
+      {
+        "hour": "17:08",
+        "frequencyHz": 60.1,
+        "generationMw": 2416.3
+      },
+      {
+        "hour": "17:13",
+        "frequencyHz": 60,
+        "generationMw": 2417.1
+      },
+      {
+        "hour": "17:18",
+        "frequencyHz": 60,
+        "generationMw": 2427.8
+      },
+      {
+        "hour": "17:23",
+        "frequencyHz": 60.2,
+        "generationMw": 2451
+      },
+      {
+        "hour": "17:28",
+        "frequencyHz": 60.1,
+        "generationMw": 2443.9
+      },
+      {
+        "hour": "17:33",
+        "frequencyHz": 59.7,
+        "generationMw": 2433.4
+      },
+      {
+        "hour": "17:38",
+        "frequencyHz": 60,
+        "generationMw": 2457.2
+      },
+      {
+        "hour": "17:43",
+        "frequencyHz": 60,
+        "generationMw": 2467.6
+      },
+      {
+        "hour": "17:48",
+        "frequencyHz": 60.1,
+        "generationMw": 2471.1
+      },
+      {
+        "hour": "17:53",
+        "frequencyHz": 60.1,
+        "generationMw": 2481.4
+      },
+      {
+        "hour": "17:58",
+        "frequencyHz": 60.2,
+        "generationMw": 2498.2
+      },
+      {
+        "hour": "18:03",
+        "frequencyHz": 59.9,
+        "generationMw": 2482.9
+      },
+      {
+        "hour": "18:08",
+        "frequencyHz": 59.9,
+        "generationMw": 2486.4
+      },
+      {
+        "hour": "18:13",
+        "frequencyHz": 60.2,
+        "generationMw": 2510.1
+      },
+      {
+        "hour": "18:18",
+        "frequencyHz": 60,
+        "generationMw": 2500.7
+      },
+      {
+        "hour": "18:23",
+        "frequencyHz": 60,
+        "generationMw": 2489
+      },
+      {
+        "hour": "18:28",
+        "frequencyHz": 60,
+        "generationMw": 2484.8
+      },
+      {
+        "hour": "18:33",
+        "frequencyHz": 60.1,
+        "generationMw": 2493.8
+      },
+      {
+        "hour": "18:38",
+        "frequencyHz": 60,
+        "generationMw": 2495.1
+      },
+      {
+        "hour": "18:43",
+        "frequencyHz": 59.9,
+        "generationMw": 2498.2
+      },
+      {
+        "hour": "18:48",
+        "frequencyHz": 60,
+        "generationMw": 2505.4
+      },
+      {
+        "hour": "18:53",
+        "frequencyHz": 60,
+        "generationMw": 2508.3
+      },
+      {
+        "hour": "18:58",
+        "frequencyHz": 60,
+        "generationMw": 2499.3
+      },
+      {
+        "hour": "19:03",
+        "frequencyHz": 60,
+        "generationMw": 2497.9
+      },
+      {
+        "hour": "19:08",
+        "frequencyHz": 60,
+        "generationMw": 2502.4
+      },
+      {
+        "hour": "19:13",
+        "frequencyHz": 59.9,
+        "generationMw": 2499.1
+      },
+      {
+        "hour": "19:18",
+        "frequencyHz": 60,
+        "generationMw": 2503.5
+      },
+      {
+        "hour": "19:23",
+        "frequencyHz": 60.1,
+        "generationMw": 2505.7
+      },
+      {
+        "hour": "19:28",
+        "frequencyHz": 60,
+        "generationMw": 2501.9
+      },
+      {
+        "hour": "19:33",
+        "frequencyHz": 60,
+        "generationMw": 2498
       }
     ]
   }
